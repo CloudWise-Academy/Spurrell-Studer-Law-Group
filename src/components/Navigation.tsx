@@ -26,19 +26,15 @@ export const Navigation = () => {
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         isScrolled 
           ? "bg-background/95 backdrop-blur-md shadow-lg" 
-          : "bg-transparent"
+          : "bg-background/80 backdrop-blur-sm"
       }`}
     >
       <div className="container px-4 mx-auto">
         <div className="flex items-center justify-between h-20">
           {/* Logo */}
-          <a href="#" className="flex items-center gap-2 group">
-            <Scale className={`h-8 w-8 transition-colors ${
-              isScrolled ? "text-accent" : "text-accent"
-            }`} />
-            <span className={`text-2xl font-bold transition-colors ${
-              isScrolled ? "text-foreground" : "text-primary-foreground"
-            }`}>
+          <a href="/" className="flex items-center gap-2 group">
+            <Scale className="h-8 w-8 text-accent transition-colors" />
+            <span className="text-2xl font-bold text-foreground transition-colors">
               Premier Law
             </span>
           </a>
@@ -49,17 +45,12 @@ export const Navigation = () => {
               <a
                 key={link.href}
                 href={link.href}
-                className={`font-medium transition-colors hover:text-accent ${
-                  isScrolled ? "text-foreground" : "text-primary-foreground"
-                }`}
+                className="font-medium text-foreground transition-colors hover:text-accent"
               >
                 {link.label}
               </a>
             ))}
-            <Button 
-              variant={isScrolled ? "hero" : "outline"}
-              className={!isScrolled ? "border-primary-foreground/20 text-primary-foreground hover:bg-primary-foreground/10 hover:text-primary-foreground" : ""}
-            >
+            <Button variant="hero">
               Free Consultation
             </Button>
           </div>
@@ -70,9 +61,9 @@ export const Navigation = () => {
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
           >
             {isMobileMenuOpen ? (
-              <X className={`h-6 w-6 ${isScrolled ? "text-foreground" : "text-primary-foreground"}`} />
+              <X className="h-6 w-6 text-foreground" />
             ) : (
-              <Menu className={`h-6 w-6 ${isScrolled ? "text-foreground" : "text-primary-foreground"}`} />
+              <Menu className="h-6 w-6 text-foreground" />
             )}
           </button>
         </div>
