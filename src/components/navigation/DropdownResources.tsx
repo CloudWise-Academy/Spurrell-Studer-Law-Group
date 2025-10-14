@@ -30,17 +30,17 @@ const resources = [
 
 export const DropdownResources = () => {
   return (
-    <div className="w-64 bg-background/98 backdrop-blur-xl border shadow-lg rounded-lg p-3">
+    <div className="w-56 p-3">
       <ul className="space-y-1">
         {resources.map((resource) => (
           <li key={resource.title}>
             <Link
               to={resource.link}
-              className="flex items-start gap-3 p-3 rounded-md hover:bg-accent/50 transition-all duration-200 group"
+              className="flex items-start gap-2 p-2 rounded-md hover:bg-accent/10 transition-colors"
             >
-              <resource.icon className="h-5 w-5 text-accent mt-0.5 group-hover:scale-110 transition-transform" />
+              <resource.icon className="h-4 w-4 text-accent mt-0.5" />
               <div>
-                <h4 className="font-medium text-sm text-foreground group-hover:text-accent transition-colors">
+                <h4 className="font-medium text-sm text-foreground">
                   {resource.title}
                 </h4>
                 <p className="text-xs text-muted-foreground">{resource.description}</p>

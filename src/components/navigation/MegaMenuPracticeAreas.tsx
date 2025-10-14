@@ -42,32 +42,23 @@ const practiceAreas = [
 
 export const MegaMenuPracticeAreas = () => {
   return (
-    <div className="w-full bg-background/98 backdrop-blur-xl border-t shadow-lg p-6">
-      <div className="container mx-auto">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 mb-4">
-          {practiceAreas.map((area, index) => (
-            <Link
-              key={area.title}
-              to={area.link}
-              className="group flex items-start gap-3 p-4 rounded-lg hover:bg-accent/50 transition-all duration-200 hover:shadow-md"
-              style={{ animationDelay: `${index * 50}ms` }}
-            >
-              <area.icon className="h-6 w-6 text-accent mt-1 group-hover:scale-110 transition-transform" />
-              <div>
-                <h3 className="font-semibold text-foreground group-hover:text-accent transition-colors">
-                  {area.title}
-                </h3>
-                <p className="text-sm text-muted-foreground">{area.description}</p>
-              </div>
-            </Link>
-          ))}
-        </div>
-        <Link
-          to="/practice-areas"
-          className="text-sm text-accent hover:underline font-medium inline-flex items-center gap-1"
-        >
-          View All Services →
-        </Link>
+    <div className="w-[600px] p-4">
+      <div className="grid grid-cols-2 gap-3">
+        {practiceAreas.map((area) => (
+          <Link
+            key={area.title}
+            to={area.link}
+            className="flex items-start gap-3 p-3 rounded-md hover:bg-accent/10 transition-colors"
+          >
+            <area.icon className="h-5 w-5 text-accent mt-0.5" />
+            <div>
+              <h3 className="font-semibold text-sm text-foreground">
+                {area.title}
+              </h3>
+              <p className="text-xs text-muted-foreground">{area.description}</p>
+            </div>
+          </Link>
+        ))}
       </div>
     </div>
   );

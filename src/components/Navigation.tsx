@@ -45,22 +45,6 @@ export const Navigation = () => {
           : "bg-background/80 backdrop-blur-sm"
       }`}
     >
-      {/* Utility Header */}
-      <div className="hidden lg:block border-b border-border/50">
-        <div className="container px-4 mx-auto">
-          <div className="flex items-center justify-end h-10 text-sm">
-            <div className="flex items-center gap-6 text-muted-foreground">
-              <a href="tel:423-555-0100" className="flex items-center gap-2 hover:text-accent transition-colors">
-                <Phone className="h-4 w-4" />
-                (423) 555-0100
-              </a>
-              <span>Mon-Fri: 8AM-6PM</span>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      {/* Main Navigation */}
       <div className="container px-4 mx-auto">
         <div className="flex items-center justify-between h-20">
           {/* Logo */}
@@ -72,11 +56,11 @@ export const Navigation = () => {
           </Link>
 
           {/* Desktop Navigation */}
-          <div className="hidden lg:flex items-center gap-6">
+          <div className="hidden md:flex items-center gap-8">
             <NavigationMenu>
               <NavigationMenuList>
                 <NavigationMenuItem>
-                  <NavigationMenuTrigger className="font-medium">
+                  <NavigationMenuTrigger className="font-medium text-foreground hover:text-accent">
                     Practice Areas
                   </NavigationMenuTrigger>
                   <NavigationMenuContent>
@@ -85,7 +69,7 @@ export const Navigation = () => {
                 </NavigationMenuItem>
 
                 <NavigationMenuItem>
-                  <NavigationMenuTrigger className="font-medium">
+                  <NavigationMenuTrigger className="font-medium text-foreground hover:text-accent">
                     Locations
                   </NavigationMenuTrigger>
                   <NavigationMenuContent>
@@ -94,7 +78,7 @@ export const Navigation = () => {
                 </NavigationMenuItem>
 
                 <NavigationMenuItem>
-                  <NavigationMenuTrigger className="font-medium">
+                  <NavigationMenuTrigger className="font-medium text-foreground hover:text-accent">
                     Resources
                   </NavigationMenuTrigger>
                   <NavigationMenuContent>
@@ -103,7 +87,7 @@ export const Navigation = () => {
                 </NavigationMenuItem>
 
                 <NavigationMenuItem>
-                  <NavigationMenuTrigger className="font-medium">
+                  <NavigationMenuTrigger className="font-medium text-foreground hover:text-accent">
                     About
                   </NavigationMenuTrigger>
                   <NavigationMenuContent>
@@ -120,16 +104,15 @@ export const Navigation = () => {
               Contact
             </Link>
 
-            <Button variant="hero" size="lg" asChild>
+            <Button variant="hero" asChild>
               <Link to="/contact">Free Consultation</Link>
             </Button>
           </div>
 
           {/* Mobile Menu Button */}
           <button
-            className="lg:hidden"
+            className="md:hidden"
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-            aria-label="Toggle menu"
           >
             {isMobileMenuOpen ? (
               <X className="h-6 w-6 text-foreground" />
@@ -142,91 +125,91 @@ export const Navigation = () => {
 
       {/* Mobile Menu */}
       {isMobileMenuOpen && (
-        <div className="lg:hidden fixed inset-0 top-20 bg-background/98 backdrop-blur-xl overflow-y-auto z-50 animate-fade-in">
-          <div className="container px-4 py-6">
-            <Accordion type="single" collapsible className="w-full">
-              <AccordionItem value="practice-areas">
-                <AccordionTrigger className="text-lg font-semibold">
+        <div className="md:hidden py-4 bg-background/95 backdrop-blur-md rounded-b-lg shadow-lg">
+          <div className="flex flex-col gap-4">
+            <Accordion type="single" collapsible className="w-full px-4">
+              <AccordionItem value="practice-areas" className="border-b-0">
+                <AccordionTrigger className="font-medium py-2">
                   Practice Areas
                 </AccordionTrigger>
                 <AccordionContent>
-                  <div className="space-y-2 pl-4">
-                    <Link to="/bankruptcy" className="block py-2 text-muted-foreground hover:text-accent">
+                  <div className="flex flex-col gap-2 pl-4">
+                    <Link to="/bankruptcy" className="py-2 font-medium text-foreground hover:text-accent transition-colors">
                       Bankruptcy
                     </Link>
-                    <Link to="/personal-injury" className="block py-2 text-muted-foreground hover:text-accent">
+                    <Link to="/personal-injury" className="py-2 font-medium text-foreground hover:text-accent transition-colors">
                       Personal Injury
                     </Link>
-                    <Link to="/disability" className="block py-2 text-muted-foreground hover:text-accent">
+                    <Link to="/disability" className="py-2 font-medium text-foreground hover:text-accent transition-colors">
                       Disability
                     </Link>
-                    <Link to="/family-law" className="block py-2 text-muted-foreground hover:text-accent">
+                    <Link to="/family-law" className="py-2 font-medium text-foreground hover:text-accent transition-colors">
                       Family Law
                     </Link>
-                    <Link to="/estate-planning" className="block py-2 text-muted-foreground hover:text-accent">
+                    <Link to="/estate-planning" className="py-2 font-medium text-foreground hover:text-accent transition-colors">
                       Estate Planning
                     </Link>
-                    <Link to="/criminal-defense" className="block py-2 text-muted-foreground hover:text-accent">
+                    <Link to="/criminal-defense" className="py-2 font-medium text-foreground hover:text-accent transition-colors">
                       Criminal Defense
                     </Link>
                   </div>
                 </AccordionContent>
               </AccordionItem>
 
-              <AccordionItem value="locations">
-                <AccordionTrigger className="text-lg font-semibold">
+              <AccordionItem value="locations" className="border-b-0">
+                <AccordionTrigger className="font-medium py-2">
                   Locations
                 </AccordionTrigger>
                 <AccordionContent>
-                  <div className="space-y-2 pl-4">
-                    <Link to="/locations" className="block py-2 text-muted-foreground hover:text-accent">
+                  <div className="flex flex-col gap-2 pl-4">
+                    <Link to="/locations" className="py-2 font-medium text-foreground hover:text-accent transition-colors">
                       All Locations
                     </Link>
-                    <Link to="/locations/johnson-city-personal-injury" className="block py-2 text-muted-foreground hover:text-accent">
+                    <Link to="/locations/johnson-city-personal-injury" className="py-2 font-medium text-foreground hover:text-accent transition-colors">
                       Johnson City
                     </Link>
-                    <Link to="/locations/bristol-personal-injury" className="block py-2 text-muted-foreground hover:text-accent">
+                    <Link to="/locations/bristol-personal-injury" className="py-2 font-medium text-foreground hover:text-accent transition-colors">
                       Bristol
                     </Link>
-                    <Link to="/locations/kingsport-personal-injury" className="block py-2 text-muted-foreground hover:text-accent">
+                    <Link to="/locations/kingsport-personal-injury" className="py-2 font-medium text-foreground hover:text-accent transition-colors">
                       Kingsport
                     </Link>
                   </div>
                 </AccordionContent>
               </AccordionItem>
 
-              <AccordionItem value="resources">
-                <AccordionTrigger className="text-lg font-semibold">
+              <AccordionItem value="resources" className="border-b-0">
+                <AccordionTrigger className="font-medium py-2">
                   Resources
                 </AccordionTrigger>
                 <AccordionContent>
-                  <div className="space-y-2 pl-4">
-                    <Link to="/blog" className="block py-2 text-muted-foreground hover:text-accent">
+                  <div className="flex flex-col gap-2 pl-4">
+                    <Link to="/blog" className="py-2 font-medium text-foreground hover:text-accent transition-colors">
                       Blog
                     </Link>
-                    <Link to="/success-stories" className="block py-2 text-muted-foreground hover:text-accent">
+                    <Link to="/success-stories" className="py-2 font-medium text-foreground hover:text-accent transition-colors">
                       Success Stories
                     </Link>
-                    <Link to="/faq" className="block py-2 text-muted-foreground hover:text-accent">
+                    <Link to="/faq" className="py-2 font-medium text-foreground hover:text-accent transition-colors">
                       FAQ
                     </Link>
-                    <Link to="/bankruptcy-calculator" className="block py-2 text-muted-foreground hover:text-accent">
+                    <Link to="/bankruptcy-calculator" className="py-2 font-medium text-foreground hover:text-accent transition-colors">
                       Calculators
                     </Link>
                   </div>
                 </AccordionContent>
               </AccordionItem>
 
-              <AccordionItem value="about">
-                <AccordionTrigger className="text-lg font-semibold">
+              <AccordionItem value="about" className="border-b-0">
+                <AccordionTrigger className="font-medium py-2">
                   About
                 </AccordionTrigger>
                 <AccordionContent>
-                  <div className="space-y-2 pl-4">
-                    <Link to="/about" className="block py-2 text-muted-foreground hover:text-accent">
+                  <div className="flex flex-col gap-2 pl-4">
+                    <Link to="/about" className="py-2 font-medium text-foreground hover:text-accent transition-colors">
                       Our Story
                     </Link>
-                    <Link to="/attorneys" className="block py-2 text-muted-foreground hover:text-accent">
+                    <Link to="/attorneys" className="py-2 font-medium text-foreground hover:text-accent transition-colors">
                       Meet Our Team
                     </Link>
                   </div>
@@ -234,23 +217,14 @@ export const Navigation = () => {
               </AccordionItem>
             </Accordion>
 
-            <div className="mt-6 space-y-4 pt-6 border-t">
-              <Link
-                to="/contact"
-                className="block text-lg font-semibold text-foreground hover:text-accent"
-              >
-                Contact
-              </Link>
-
-              <a
-                href="tel:423-555-0100"
-                className="flex items-center gap-2 text-accent font-semibold text-lg"
-              >
-                <Phone className="h-5 w-5" />
-                (423) 555-0100
-              </a>
-
-              <Button variant="hero" size="lg" className="w-full" asChild>
+            <Link
+              to="/contact"
+              className="px-4 py-2 font-medium text-foreground hover:text-accent transition-colors"
+            >
+              Contact
+            </Link>
+            <div className="px-4">
+              <Button variant="hero" className="w-full" asChild>
                 <Link to="/contact">Free Consultation</Link>
               </Button>
             </div>

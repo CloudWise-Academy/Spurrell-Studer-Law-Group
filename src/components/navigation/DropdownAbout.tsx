@@ -21,16 +21,16 @@ const aboutLinks = [
 
 export const DropdownAbout = () => {
   return (
-    <div className="w-56 bg-background/98 backdrop-blur-xl border shadow-lg rounded-lg p-3">
+    <div className="w-48 p-3">
       <ul className="space-y-1">
         {aboutLinks.map((item) => (
           <li key={item.title}>
             <Link
               to={item.link}
-              className="flex items-center gap-3 p-3 rounded-md hover:bg-accent/50 transition-all duration-200 group"
+              className="flex items-center gap-2 p-2 rounded-md hover:bg-accent/10 transition-colors"
             >
-              <item.icon className="h-5 w-5 text-accent group-hover:scale-110 transition-transform" />
-              <span className="font-medium text-sm text-foreground group-hover:text-accent transition-colors">
+              <item.icon className="h-4 w-4 text-accent" />
+              <span className="font-medium text-sm text-foreground">
                 {item.title}
               </span>
             </Link>

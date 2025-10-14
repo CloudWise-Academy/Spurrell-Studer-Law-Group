@@ -30,40 +30,28 @@ const locations = [
 
 export const MegaMenuLocations = () => {
   return (
-    <div className="w-full bg-background/98 backdrop-blur-xl border-t shadow-lg p-6">
-      <div className="container mx-auto">
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-4">
-          {locations.map((location, index) => (
-            <div
-              key={location.city}
-              className="space-y-3"
-              style={{ animationDelay: `${index * 50}ms` }}
-            >
-              <div className="flex items-center gap-2 pb-2 border-b">
-                <MapPin className="h-5 w-5 text-accent" />
-                <h3 className="font-semibold text-foreground">{location.city}</h3>
-              </div>
-              <ul className="space-y-2">
-                {location.areas.map((area) => (
-                  <li key={area.name}>
-                    <Link
-                      to={area.link}
-                      className="text-sm text-muted-foreground hover:text-accent transition-colors hover:underline block py-1"
-                    >
-                      {area.name}
-                    </Link>
-                  </li>
-                ))}
-              </ul>
+    <div className="w-[500px] p-4">
+      <div className="grid grid-cols-3 gap-4">
+        {locations.map((location) => (
+          <div key={location.city} className="space-y-2">
+            <div className="flex items-center gap-2 pb-2 border-b">
+              <MapPin className="h-4 w-4 text-accent" />
+              <h3 className="font-semibold text-sm text-foreground">{location.city}</h3>
             </div>
-          ))}
-        </div>
-        <Link
-          to="/locations"
-          className="text-sm text-accent hover:underline font-medium inline-flex items-center gap-1"
-        >
-          View All Locations →
-        </Link>
+            <ul className="space-y-1">
+              {location.areas.map((area) => (
+                <li key={area.name}>
+                  <Link
+                    to={area.link}
+                    className="text-xs text-muted-foreground hover:text-accent transition-colors block py-1"
+                  >
+                    {area.name}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
       </div>
     </div>
   );
