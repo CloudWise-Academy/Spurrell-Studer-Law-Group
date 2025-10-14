@@ -5,25 +5,25 @@ const locations = [
   {
     city: "Johnson City",
     areas: [
-      { name: "Bankruptcy", link: "/locations/johnson-city-bankruptcy" },
-      { name: "Personal Injury", link: "/locations/johnson-city-personal-injury" },
-      { name: "Disability", link: "/locations/johnson-city-disability" },
+      { name: "Bankruptcy", link: "/locations/johnson-city/bankruptcy" },
+      { name: "Personal Injury", link: "/locations/johnson-city/personal-injury" },
+      { name: "Disability", link: "/locations/johnson-city/disability" },
     ],
   },
   {
     city: "Bristol",
     areas: [
-      { name: "Bankruptcy", link: "/locations/bristol-bankruptcy" },
-      { name: "Personal Injury", link: "/locations/bristol-personal-injury" },
-      { name: "Disability", link: "/locations/bristol-disability" },
+      { name: "Bankruptcy", link: "/locations/bristol/bankruptcy" },
+      { name: "Personal Injury", link: "/locations/bristol/personal-injury" },
+      { name: "Disability", link: "/locations/bristol/disability" },
     ],
   },
   {
     city: "Kingsport",
     areas: [
-      { name: "Bankruptcy", link: "/locations/kingsport-bankruptcy" },
-      { name: "Personal Injury", link: "/locations/kingsport-personal-injury" },
-      { name: "Disability", link: "/locations/kingsport-disability" },
+      { name: "Bankruptcy", link: "/locations/kingsport/bankruptcy" },
+      { name: "Personal Injury", link: "/locations/kingsport/personal-injury" },
+      { name: "Disability", link: "/locations/kingsport/disability" },
     ],
   },
 ];

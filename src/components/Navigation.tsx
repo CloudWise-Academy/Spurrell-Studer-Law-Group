@@ -165,13 +165,13 @@ export const Navigation = () => {
                     <Link to="/locations" className="py-2 font-medium text-foreground hover:text-accent transition-colors">
                       All Locations
                     </Link>
-                    <Link to="/locations/johnson-city-personal-injury" className="py-2 font-medium text-foreground hover:text-accent transition-colors">
+                    <Link to="/locations/johnson-city/personal-injury" className="py-2 font-medium text-foreground hover:text-accent transition-colors">
                       Johnson City
                     </Link>
-                    <Link to="/locations/bristol-personal-injury" className="py-2 font-medium text-foreground hover:text-accent transition-colors">
+                    <Link to="/locations/bristol/personal-injury" className="py-2 font-medium text-foreground hover:text-accent transition-colors">
                       Bristol
                     </Link>
-                    <Link to="/locations/kingsport-personal-injury" className="py-2 font-medium text-foreground hover:text-accent transition-colors">
+                    <Link to="/locations/kingsport/personal-injury" className="py-2 font-medium text-foreground hover:text-accent transition-colors">
                       Kingsport
                     </Link>
                   </div>
