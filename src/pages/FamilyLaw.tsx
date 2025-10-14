@@ -25,7 +25,7 @@ const FamilyLaw = () => {
               </p>
               <div className="flex gap-4 justify-center">
                 <Button size="xl" asChild>
-                  <a href="#contact">Free Consultation</a>
+                  <Link to="/contact">Free Consultation</Link>
                 </Button>
                 <Button size="xl" variant="outline" asChild>
                   <Link to="/">Back to Home</Link>
@@ -110,7 +110,7 @@ const FamilyLaw = () => {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Button size="xl" asChild>
-                <Link to="/#contact">Contact Us Today</Link>
+                <Link to="/contact">Contact Us Today</Link>
               </Button>
               <Button size="xl" variant="outline" asChild>
                 <a href="tel:+14235551234">(423) 555-1234</a>

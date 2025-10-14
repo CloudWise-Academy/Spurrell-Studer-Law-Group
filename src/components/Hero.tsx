@@ -1,5 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { Phone, ArrowRight } from "lucide-react";
+import { Link } from "react-router-dom";
 import heroBackground from "@/assets/hero-background.jpg";
 
 export const Hero = () => {
@@ -24,13 +25,15 @@ export const Hero = () => {
           </p>
           
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
-            <Button size="xl" variant="hero" className="group">
-              <Phone className="mr-2 h-5 w-5" />
-              Call (423) 928-6106
-              <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
+            <Button size="xl" variant="hero" className="group" asChild>
+              <a href="tel:+14239286106">
+                <Phone className="mr-2 h-5 w-5" />
+                Call (423) 928-6106
+                <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
+              </a>
             </Button>
-            <Button size="xl" variant="outline" className="bg-primary-foreground/10 border-primary-foreground/20 text-primary-foreground hover:bg-primary-foreground/20 hover:text-primary-foreground backdrop-blur-sm">
-              Free Consultation
+            <Button size="xl" variant="outline" className="bg-primary-foreground/10 border-primary-foreground/20 text-primary-foreground hover:bg-primary-foreground/20 hover:text-primary-foreground backdrop-blur-sm" asChild>
+              <Link to="/contact">Free Consultation</Link>
             </Button>
           </div>
 
