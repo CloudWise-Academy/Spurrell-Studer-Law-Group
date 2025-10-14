@@ -4,9 +4,21 @@ import { Link } from "react-router-dom";
 
 const practiceAreas = [
   {
+    icon: Scale,
+    title: "Bankruptcy",
+    description: "Fresh start through Chapter 7 and Chapter 13 bankruptcy. Stop foreclosure and eliminate debt.",
+    link: "/bankruptcy",
+  },
+  {
+    icon: Heart,
+    title: "Social Security Disability",
+    description: "Fight SSDI denials and get the disability benefits you deserve.",
+    link: "/disability",
+  },
+  {
     icon: Car,
     title: "Personal Injury",
-    description: "Comprehensive representation for accident victims seeking justice and fair compensation.",
+    description: "Maximum compensation for auto accidents, slip & falls, and workplace injuries.",
     link: "/personal-injury",
   },
   {
@@ -16,28 +28,16 @@ const practiceAreas = [
     link: "/family-law",
   },
   {
-    icon: Scale,
+    icon: Briefcase,
     title: "Criminal Defense",
     description: "Aggressive defense protecting your rights and freedom at every stage.",
     link: "/criminal-defense",
   },
   {
-    icon: Briefcase,
+    icon: Home,
     title: "Business Law",
     description: "Strategic counsel for contracts, disputes, and business formation.",
     link: "/business-law",
-  },
-  {
-    icon: Home,
-    title: "Estate Planning",
-    description: "Secure your legacy with comprehensive wills, trusts, and estate administration.",
-    link: "/estate-planning",
-  },
-  {
-    icon: Heart,
-    title: "Medical Malpractice",
-    description: "Holding healthcare providers accountable for negligent care.",
-    link: "/medical-malpractice",
   },
 ];
 

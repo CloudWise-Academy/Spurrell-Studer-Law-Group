@@ -77,22 +77,31 @@ const PersonalInjury = () => {
               <h2 className="text-4xl font-display font-bold mb-12 text-center">
                 Cases We Handle
               </h2>
-              <div className="grid md:grid-cols-3 gap-8">
-                {[
-                  "Motor Vehicle Accidents",
-                  "Slip and Fall Incidents",
-                  "Workplace Injuries",
-                  "Medical Malpractice",
-                  "Product Liability",
-                  "Wrongful Death",
-                  "Dog Bites & Attacks",
-                  "Premises Liability",
-                  "Catastrophic Injuries"
-                ].map((caseType, index) => (
-                  <Card key={index} className="p-6 hover-lift border-border/50">
-                    <p className="font-semibold">{caseType}</p>
+              <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <Link to="/personal-injury/auto-accidents">
+                  <Card className="p-6 hover-lift border-border/50 h-full cursor-pointer">
+                    <h3 className="font-semibold mb-2">Auto Accidents</h3>
+                    <p className="text-sm text-muted-foreground">Car, truck, and motorcycle crashes</p>
                   </Card>
-                ))}
+                </Link>
+                <Link to="/personal-injury/slip-and-fall">
+                  <Card className="p-6 hover-lift border-border/50 h-full cursor-pointer">
+                    <h3 className="font-semibold mb-2">Slip & Fall</h3>
+                    <p className="text-sm text-muted-foreground">Premises liability claims</p>
+                  </Card>
+                </Link>
+                <Link to="/personal-injury/workplace-injuries">
+                  <Card className="p-6 hover-lift border-border/50 h-full cursor-pointer">
+                    <h3 className="font-semibold mb-2">Workplace Injuries</h3>
+                    <p className="text-sm text-muted-foreground">Workers' comp and third-party claims</p>
+                  </Card>
+                </Link>
+                <Link to="/personal-injury/wrongful-death">
+                  <Card className="p-6 hover-lift border-border/50 h-full cursor-pointer">
+                    <h3 className="font-semibold mb-2">Wrongful Death</h3>
+                    <p className="text-sm text-muted-foreground">Justice for families</p>
+                  </Card>
+                </Link>
               </div>
             </div>
           </div>

@@ -15,10 +15,11 @@ export const Navigation = () => {
   }, []);
 
   const navLinks = [
-    { label: "Practice Areas", href: "#practice-areas" },
-    { label: "Our Team", href: "#attorneys" },
-    { label: "Testimonials", href: "#testimonials" },
-    { label: "Contact", href: "#contact" },
+    { label: "About", href: "/about" },
+    { label: "Practice Areas", href: "/#practice-areas" },
+    { label: "Our Team", href: "/attorneys" },
+    { label: "FAQ", href: "/faq" },
+    { label: "Contact", href: "/contact" },
   ];
 
   return (
@@ -50,8 +51,8 @@ export const Navigation = () => {
                 {link.label}
               </a>
             ))}
-            <Button variant="hero">
-              Free Consultation
+            <Button variant="hero" asChild>
+              <a href="/contact">Free Consultation</a>
             </Button>
           </div>
 
@@ -83,8 +84,8 @@ export const Navigation = () => {
                 </a>
               ))}
               <div className="px-4">
-                <Button variant="hero" className="w-full">
-                  Free Consultation
+                <Button variant="hero" className="w-full" asChild>
+                  <a href="/contact">Free Consultation</a>
                 </Button>
               </div>
             </div>
