@@ -25,7 +25,7 @@ const EstatePlanning = () => {
               </p>
               <div className="flex gap-4 justify-center">
                 <Button size="xl" asChild>
-                  <a href="#contact">Plan Your Estate</a>
+                  <Link to="/contact#contact">Plan Your Estate</Link>
                 </Button>
                 <Button size="xl" variant="outline" asChild>
                   <Link to="/">Back to Home</Link>
@@ -110,7 +110,7 @@ const EstatePlanning = () => {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Button size="xl" asChild>
-                <Link to="/#contact">Begin Planning</Link>
+                <Link to="/contact#contact">Begin Planning</Link>
               </Button>
               <Button size="xl" variant="outline" asChild>
                 <a href="tel:+14235551234">(423) 555-1234</a>

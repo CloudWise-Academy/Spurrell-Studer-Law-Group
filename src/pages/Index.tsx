@@ -5,7 +5,6 @@ import { AttorneyTeam } from "@/components/AttorneyTeam";
 import { Testimonials } from "@/components/Testimonials";
 import { ContactSection } from "@/components/ContactSection";
 import { Footer } from "@/components/Footer";
-import { SupportChatbot } from "@/components/SupportChatbot";
 
 const Index = () => {
   return (
@@ -27,7 +26,6 @@ const Index = () => {
         </section>
       </main>
       <Footer />
-      <SupportChatbot />
     </div>
   );
 };
