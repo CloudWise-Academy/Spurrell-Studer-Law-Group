@@ -31,17 +31,22 @@ export const SupportChatbot = () => {
     scrollToBottom();
   }, [messages]);
 
-  const handleSend = async () => {
-    if (!input.trim() || isLoading) return;
-
-    const userMessage: Message = { role: "user", content: input };
-    setMessages((prev) => [...prev, userMessage]);
+  const handleTalkToPerson = () => {
+    const requestMessage: Message = {
+      role: "user",
+      content: "I'd like to speak with someone from the firm.",
+    };
+    setMessages((prev) => [...prev, requestMessage]);
     setInput("");
+    handleSendMessage([...messages, requestMessage]);
+  };
+
+  const handleSendMessage = async (conversationMessages: Message[]) => {
     setIsLoading(true);
 
     try {
       const { data, error } = await supabase.functions.invoke("support-chat", {
-        body: { messages: [...messages, userMessage] },
+        body: { messages: conversationMessages },
       });
 
       if (error) throw error;
@@ -83,6 +88,15 @@ export const SupportChatbot = () => {
     } finally {
       setIsLoading(false);
     }
+  };
+
+  const handleSend = () => {
+    if (!input.trim() || isLoading) return;
+
+    const userMessage: Message = { role: "user", content: input };
+    setMessages((prev) => [...prev, userMessage]);
+    setInput("");
+    handleSendMessage([...messages, userMessage]);
   };
 
   const handleKeyPress = (e: React.KeyboardEvent) => {
@@ -128,8 +142,8 @@ export const SupportChatbot = () => {
         {messages.map((message, index) => (
           <div
             key={index}
-            className={`flex ${
-              message.role === "user" ? "justify-end" : "justify-start"
+            className={`flex flex-col ${
+              message.role === "user" ? "items-end" : "items-start"
             }`}
           >
             <div
@@ -141,6 +155,14 @@ export const SupportChatbot = () => {
             >
               <p className="text-sm whitespace-pre-wrap">{message.content}</p>
             </div>
+            {message.role === "assistant" && (
+              <button
+                onClick={handleTalkToPerson}
+                className="text-xs text-muted-foreground hover:text-accent transition-colors mt-1 ml-2"
+              >
+                Talk to a person →
+              </button>
+            )}
           </div>
         ))}
         {isLoading && (
