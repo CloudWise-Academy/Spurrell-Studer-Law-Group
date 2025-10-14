@@ -5,7 +5,23 @@ import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Index from "./pages/Index";
 import NotFound from "./pages/NotFound";
+import About from "./pages/About";
+import Attorneys from "./pages/Attorneys";
+import Contact from "./pages/Contact";
+import FAQ from "./pages/FAQ";
+import Bankruptcy from "./pages/Bankruptcy";
+import Chapter7Bankruptcy from "./pages/Chapter7Bankruptcy";
+import Chapter13Bankruptcy from "./pages/Chapter13Bankruptcy";
+import BankruptcyFAQ from "./pages/BankruptcyFAQ";
+import Disability from "./pages/Disability";
+import SSDIApplication from "./pages/SSDIApplication";
+import SSDIAppeals from "./pages/SSDIAppeals";
+import DisabilityFAQ from "./pages/DisabilityFAQ";
 import PersonalInjury from "./pages/PersonalInjury";
+import AutoAccidents from "./pages/AutoAccidents";
+import SlipAndFall from "./pages/SlipAndFall";
+import WorkplaceInjuries from "./pages/WorkplaceInjuries";
+import WrongfulDeath from "./pages/WrongfulDeath";
 import FamilyLaw from "./pages/FamilyLaw";
 import CriminalDefense from "./pages/CriminalDefense";
 import BusinessLaw from "./pages/BusinessLaw";
@@ -22,7 +38,23 @@ const App = () => (
       <BrowserRouter>
         <Routes>
           <Route path="/" element={<Index />} />
+          <Route path="/about" element={<About />} />
+          <Route path="/attorneys" element={<Attorneys />} />
+          <Route path="/contact" element={<Contact />} />
+          <Route path="/faq" element={<FAQ />} />
+          <Route path="/bankruptcy" element={<Bankruptcy />} />
+          <Route path="/bankruptcy/chapter-7" element={<Chapter7Bankruptcy />} />
+          <Route path="/bankruptcy/chapter-13" element={<Chapter13Bankruptcy />} />
+          <Route path="/bankruptcy/faq" element={<BankruptcyFAQ />} />
+          <Route path="/disability" element={<Disability />} />
+          <Route path="/disability/application" element={<SSDIApplication />} />
+          <Route path="/disability/appeals" element={<SSDIAppeals />} />
+          <Route path="/disability/faq" element={<DisabilityFAQ />} />
           <Route path="/personal-injury" element={<PersonalInjury />} />
+          <Route path="/personal-injury/auto-accidents" element={<AutoAccidents />} />
+          <Route path="/personal-injury/slip-and-fall" element={<SlipAndFall />} />
+          <Route path="/personal-injury/workplace-injuries" element={<WorkplaceInjuries />} />
+          <Route path="/personal-injury/wrongful-death" element={<WrongfulDeath />} />
           <Route path="/family-law" element={<FamilyLaw />} />
           <Route path="/criminal-defense" element={<CriminalDefense />} />
           <Route path="/business-law" element={<BusinessLaw />} />
