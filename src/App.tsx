@@ -9,6 +9,7 @@ import About from "./pages/About";
 import Attorneys from "./pages/Attorneys";
 import Contact from "./pages/Contact";
 import FAQ from "./pages/FAQ";
+import Locations from "./pages/Locations";
 import Bankruptcy from "./pages/Bankruptcy";
 import Chapter7Bankruptcy from "./pages/Chapter7Bankruptcy";
 import Chapter13Bankruptcy from "./pages/Chapter13Bankruptcy";
@@ -27,6 +28,9 @@ import CriminalDefense from "./pages/CriminalDefense";
 import BusinessLaw from "./pages/BusinessLaw";
 import EstatePlanning from "./pages/EstatePlanning";
 import MedicalMalpractice from "./pages/MedicalMalpractice";
+import JohnsonCityBankruptcy from "./pages/locations/JohnsonCityBankruptcy";
+import BristolBankruptcy from "./pages/locations/BristolBankruptcy";
+import KingsportBankruptcy from "./pages/locations/KingsportBankruptcy";
 
 const queryClient = new QueryClient();
 
@@ -42,6 +46,7 @@ const App = () => (
           <Route path="/attorneys" element={<Attorneys />} />
           <Route path="/contact" element={<Contact />} />
           <Route path="/faq" element={<FAQ />} />
+          <Route path="/locations" element={<Locations />} />
           <Route path="/bankruptcy" element={<Bankruptcy />} />
           <Route path="/bankruptcy/chapter-7" element={<Chapter7Bankruptcy />} />
           <Route path="/bankruptcy/chapter-13" element={<Chapter13Bankruptcy />} />
@@ -60,6 +65,9 @@ const App = () => (
           <Route path="/business-law" element={<BusinessLaw />} />
           <Route path="/estate-planning" element={<EstatePlanning />} />
           <Route path="/medical-malpractice" element={<MedicalMalpractice />} />
+          <Route path="/locations/johnson-city/bankruptcy" element={<JohnsonCityBankruptcy />} />
+          <Route path="/locations/bristol/bankruptcy" element={<BristolBankruptcy />} />
+          <Route path="/locations/kingsport/bankruptcy" element={<KingsportBankruptcy />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
         </Routes>
