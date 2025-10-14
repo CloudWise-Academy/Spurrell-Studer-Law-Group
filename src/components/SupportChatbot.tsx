@@ -1,6 +1,15 @@
 import { useState, useRef, useEffect } from "react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
+import { Textarea } from "@/components/ui/textarea";
+import { Label } from "@/components/ui/label";
+import {
+  Dialog,
+  DialogContent,
+  DialogDescription,
+  DialogHeader,
+  DialogTitle,
+} from "@/components/ui/dialog";
 import { MessageCircle, X, Send, Loader2 } from "lucide-react";
 import { supabase } from "@/integrations/supabase/client";
 import { useToast } from "@/hooks/use-toast";
@@ -10,8 +19,22 @@ interface Message {
   content: string;
 }
 
+interface ContactForm {
+  name: string;
+  email: string;
+  phone: string;
+  message: string;
+}
+
 export const SupportChatbot = () => {
   const [isOpen, setIsOpen] = useState(false);
+  const [isContactModalOpen, setIsContactModalOpen] = useState(false);
+  const [contactForm, setContactForm] = useState<ContactForm>({
+    name: "",
+    email: "",
+    phone: "",
+    message: "",
+  });
   const [messages, setMessages] = useState<Message[]>([
     {
       role: "assistant",
@@ -32,13 +55,34 @@ export const SupportChatbot = () => {
   }, [messages]);
 
   const handleTalkToPerson = () => {
-    const requestMessage: Message = {
-      role: "user",
-      content: "I'd like to speak with someone from the firm.",
+    setIsContactModalOpen(true);
+  };
+
+  const handleSubmitContact = () => {
+    if (!contactForm.name || !contactForm.email || !contactForm.phone) {
+      toast({
+        title: "Missing Information",
+        description: "Please fill in all required fields.",
+        variant: "destructive",
+      });
+      return;
+    }
+
+    // Add confirmation message to chat
+    const confirmationMessage: Message = {
+      role: "assistant",
+      content: `Thank you, ${contactForm.name}! I've received your information. Someone from our team will reach out to you at ${contactForm.email} or ${contactForm.phone} soon${contactForm.message ? " regarding: " + contactForm.message : ""}. Is there anything else I can help you with?`,
     };
-    setMessages((prev) => [...prev, requestMessage]);
-    setInput("");
-    handleSendMessage([...messages, requestMessage]);
+    setMessages((prev) => [...prev, confirmationMessage]);
+
+    toast({
+      title: "Contact Request Submitted",
+      description: "Our team will reach out to you shortly.",
+    });
+
+    // Reset form and close modal
+    setContactForm({ name: "", email: "", phone: "", message: "" });
+    setIsContactModalOpen(false);
   };
 
   const handleSendMessage = async (conversationMessages: Message[]) => {
@@ -53,25 +97,7 @@ export const SupportChatbot = () => {
 
       const choice = data.choices?.[0];
       
-      // Check if AI wants to use a tool
-      if (choice?.message?.tool_calls) {
-        const toolCall = choice.message.tool_calls[0];
-        if (toolCall.function.name === "collect_contact_info") {
-          const args = JSON.parse(toolCall.function.arguments);
-          
-          // Show success message
-          const successMessage: Message = {
-            role: "assistant",
-            content: `Thank you, ${args.name}! I've collected your information. Someone from our team will reach out to you at ${args.email} or ${args.phone} soon to discuss ${args.matter_type || "your legal matter"}. Is there anything else I can help you with?`,
-          };
-          setMessages((prev) => [...prev, successMessage]);
-          
-          toast({
-            title: "Contact Information Received",
-            description: "Our team will reach out to you shortly.",
-          });
-        }
-      } else if (choice?.message?.content) {
+      if (choice?.message?.content) {
         const assistantMessage: Message = {
           role: "assistant",
           content: choice.message.content,
@@ -196,6 +222,67 @@ export const SupportChatbot = () => {
           </Button>
         </div>
       </div>
+
+      {/* Contact Form Modal */}
+      <Dialog open={isContactModalOpen} onOpenChange={setIsContactModalOpen}>
+        <DialogContent className="sm:max-w-md">
+          <DialogHeader>
+            <DialogTitle>Contact Our Team</DialogTitle>
+            <DialogDescription>
+              Please provide your information and we'll have someone reach out to you shortly.
+            </DialogDescription>
+          </DialogHeader>
+          <div className="space-y-4 py-4">
+            <div className="space-y-2">
+              <Label htmlFor="name">Name *</Label>
+              <Input
+                id="name"
+                value={contactForm.name}
+                onChange={(e) => setContactForm({ ...contactForm, name: e.target.value })}
+                placeholder="Your full name"
+              />
+            </div>
+            <div className="space-y-2">
+              <Label htmlFor="email">Email *</Label>
+              <Input
+                id="email"
+                type="email"
+                value={contactForm.email}
+                onChange={(e) => setContactForm({ ...contactForm, email: e.target.value })}
+                placeholder="your@email.com"
+              />
+            </div>
+            <div className="space-y-2">
+              <Label htmlFor="phone">Phone *</Label>
+              <Input
+                id="phone"
+                type="tel"
+                value={contactForm.phone}
+                onChange={(e) => setContactForm({ ...contactForm, phone: e.target.value })}
+                placeholder="(123) 456-7890"
+              />
+            </div>
+            <div className="space-y-2">
+              <Label htmlFor="message">Message (Optional)</Label>
+              <Textarea
+                id="message"
+                value={contactForm.message}
+                onChange={(e) => setContactForm({ ...contactForm, message: e.target.value })}
+                placeholder="What type of legal matter do you need help with?"
+                rows={3}
+              />
+            </div>
+          </div>
+          <div className="flex justify-end gap-3">
+            <Button variant="outline" onClick={() => setIsContactModalOpen(false)}>
+              Cancel
+            </Button>
+            <Button variant="hero" onClick={handleSubmitContact}>
+              Submit
+            </Button>
+          </div>
+        </DialogContent>
+      </Dialog>
     </div>
   );
 };
