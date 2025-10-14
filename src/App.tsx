@@ -31,6 +31,12 @@ import MedicalMalpractice from "./pages/MedicalMalpractice";
 import JohnsonCityBankruptcy from "./pages/locations/JohnsonCityBankruptcy";
 import BristolBankruptcy from "./pages/locations/BristolBankruptcy";
 import KingsportBankruptcy from "./pages/locations/KingsportBankruptcy";
+import JohnsonCityDisability from "./pages/locations/JohnsonCityDisability";
+import BristolDisability from "./pages/locations/BristolDisability";
+import KingsportDisability from "./pages/locations/KingsportDisability";
+import JohnsonCityPersonalInjury from "./pages/locations/JohnsonCityPersonalInjury";
+import BristolPersonalInjury from "./pages/locations/BristolPersonalInjury";
+import KingsportPersonalInjury from "./pages/locations/KingsportPersonalInjury";
 
 const queryClient = new QueryClient();
 
@@ -68,6 +74,12 @@ const App = () => (
           <Route path="/locations/johnson-city/bankruptcy" element={<JohnsonCityBankruptcy />} />
           <Route path="/locations/bristol/bankruptcy" element={<BristolBankruptcy />} />
           <Route path="/locations/kingsport/bankruptcy" element={<KingsportBankruptcy />} />
+          <Route path="/locations/johnson-city/disability" element={<JohnsonCityDisability />} />
+          <Route path="/locations/bristol/disability" element={<BristolDisability />} />
+          <Route path="/locations/kingsport/disability" element={<KingsportDisability />} />
+          <Route path="/locations/johnson-city/personal-injury" element={<JohnsonCityPersonalInjury />} />
+          <Route path="/locations/bristol/personal-injury" element={<BristolPersonalInjury />} />
+          <Route path="/locations/kingsport/personal-injury" element={<KingsportPersonalInjury />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
         </Routes>
