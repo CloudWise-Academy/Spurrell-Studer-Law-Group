@@ -1,13 +1,55 @@
+import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Card } from "@/components/ui/card";
 import { Phone, Mail, MapPin, Clock } from "lucide-react";
+import { supabase } from "@/integrations/supabase/client";
+import { useToast } from "@/hooks/use-toast";
 
 export const ContactSection = () => {
-  const handleSubmit = (e: React.FormEvent) => {
+  const [isSubmitting, setIsSubmitting] = useState(false);
+  const { toast } = useToast();
+
+  const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
-    // Form submission logic would go here
+    setIsSubmitting(true);
+
+    const formData = new FormData(e.currentTarget);
+    const firstName = formData.get("firstName") as string;
+    const lastName = formData.get("lastName") as string;
+    const email = formData.get("email") as string;
+    const phone = formData.get("phone") as string;
+    const message = formData.get("message") as string;
+
+    try {
+      const { error } = await supabase
+        .from("contact_submissions")
+        .insert({
+          name: `${firstName} ${lastName}`,
+          email,
+          phone,
+          message,
+        });
+
+      if (error) throw error;
+
+      toast({
+        title: "Request Submitted",
+        description: "We'll contact you within 1 hour during business hours.",
+      });
+
+      e.currentTarget.reset();
+    } catch (error) {
+      console.error("Error submitting form:", error);
+      toast({
+        title: "Submission Failed",
+        description: "Please try again or call us directly.",
+        variant: "destructive",
+      });
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   return (
@@ -27,35 +69,36 @@ export const ContactSection = () => {
               <div className="grid md:grid-cols-2 gap-4">
                 <div>
                   <label className="block text-sm font-medium mb-2">First Name</label>
-                  <Input placeholder="John" required />
+                  <Input name="firstName" placeholder="John" required />
                 </div>
                 <div>
                   <label className="block text-sm font-medium mb-2">Last Name</label>
-                  <Input placeholder="Doe" required />
+                  <Input name="lastName" placeholder="Doe" required />
                 </div>
               </div>
               
               <div>
                 <label className="block text-sm font-medium mb-2">Email</label>
-                <Input type="email" placeholder="john.doe@example.com" required />
+                <Input name="email" type="email" placeholder="john.doe@example.com" required />
               </div>
               
               <div>
                 <label className="block text-sm font-medium mb-2">Phone</label>
-                <Input type="tel" placeholder="(423) 555-0123" required />
+                <Input name="phone" type="tel" placeholder="(423) 555-0123" required />
               </div>
               
               <div>
                 <label className="block text-sm font-medium mb-2">How can we help?</label>
                 <Textarea 
+                  name="message"
                   placeholder="Tell us about your legal matter..."
                   className="min-h-32"
                   required
                 />
               </div>
 
-              <Button type="submit" size="lg" variant="hero" className="w-full">
-                Request Free Consultation
+              <Button type="submit" size="lg" variant="hero" className="w-full" disabled={isSubmitting}>
+                {isSubmitting ? "Submitting..." : "Request Free Consultation"}
               </Button>
               
               <p className="text-sm text-muted-foreground text-center">
