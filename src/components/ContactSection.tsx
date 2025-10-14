@@ -54,7 +54,7 @@ export const ContactSection = () => {
   };
 
   return (
-    <section className="py-24 bg-background">
+    <section id="contact" className="py-24 bg-background">
       <div className="container px-4 mx-auto">
         <div className="text-center mb-16 fade-in">
           <h2 className="text-4xl md:text-5xl font-bold mb-4">Get Your Free Consultation</h2>

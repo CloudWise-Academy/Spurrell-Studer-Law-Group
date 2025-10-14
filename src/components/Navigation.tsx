@@ -105,7 +105,7 @@ export const Navigation = () => {
             </Link>
 
             <Button variant="hero" asChild>
-              <Link to="/contact">Free Consultation</Link>
+              <Link to="/contact#contact">Free Consultation</Link>
             </Button>
           </div>
 
@@ -225,7 +225,7 @@ export const Navigation = () => {
             </Link>
             <div className="px-4">
               <Button variant="hero" className="w-full" asChild>
-                <Link to="/contact">Free Consultation</Link>
+                <Link to="/contact#contact">Free Consultation</Link>
               </Button>
             </div>
           </div>
