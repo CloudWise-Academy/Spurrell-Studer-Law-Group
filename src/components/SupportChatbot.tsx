@@ -54,7 +54,7 @@ export const SupportChatbot = () => {
     setMessages((prev) => [...prev, formMessage]);
   };
 
-  const handleSubmitContact = () => {
+  const handleSubmitContact = async () => {
     if (!contactForm.name || !contactForm.email || !contactForm.phone) {
       toast({
         title: "Missing Information",
@@ -64,22 +64,43 @@ export const SupportChatbot = () => {
       return;
     }
 
-    // Remove the form message and add confirmation
-    setMessages((prev) => prev.filter(msg => msg.role !== "form"));
-    
-    const confirmationMessage: Message = {
-      role: "assistant",
-      content: `Thank you, ${contactForm.name}! I've received your information. Someone from our team will reach out to you at ${contactForm.email} or ${contactForm.phone} soon${contactForm.message ? " regarding: " + contactForm.message : ""}. Is there anything else I can help you with?`,
-    };
-    setMessages((prev) => [...prev, confirmationMessage]);
+    try {
+      // Save to database
+      const { error } = await supabase
+        .from('contact_submissions')
+        .insert({
+          name: contactForm.name,
+          email: contactForm.email,
+          phone: contactForm.phone,
+          message: contactForm.message || null,
+        });
 
-    toast({
-      title: "Contact Request Submitted",
-      description: "Our team will reach out to you shortly.",
-    });
+      if (error) throw error;
 
-    // Reset form
-    setContactForm({ name: "", email: "", phone: "", message: "" });
+      // Remove the form message and add confirmation
+      setMessages((prev) => prev.filter(msg => msg.role !== "form"));
+      
+      const confirmationMessage: Message = {
+        role: "assistant",
+        content: `Thank you, ${contactForm.name}! I've received your information. Someone from our team will reach out to you at ${contactForm.email} or ${contactForm.phone} soon${contactForm.message ? " regarding: " + contactForm.message : ""}. Is there anything else I can help you with?`,
+      };
+      setMessages((prev) => [...prev, confirmationMessage]);
+
+      toast({
+        title: "Contact Request Submitted",
+        description: "Our team will reach out to you shortly.",
+      });
+
+      // Reset form
+      setContactForm({ name: "", email: "", phone: "", message: "" });
+    } catch (error) {
+      console.error("Error submitting contact form:", error);
+      toast({
+        title: "Submission Failed",
+        description: "There was an error submitting your request. Please try again.",
+        variant: "destructive",
+      });
+    }
   };
 
   const handleSendMessage = async (conversationMessages: Message[]) => {
