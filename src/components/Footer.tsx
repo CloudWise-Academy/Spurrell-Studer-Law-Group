@@ -19,19 +19,20 @@ export const Footer = () => {
           <div>
             <h3 className="font-semibold mb-4 text-lg">Quick Links</h3>
             <ul className="space-y-2 text-primary-foreground/80">
-              <li><a href="#practice-areas" className="hover:text-accent transition-colors">Practice Areas</a></li>
-              <li><a href="#attorneys" className="hover:text-accent transition-colors">Our Team</a></li>
-              <li><a href="#testimonials" className="hover:text-accent transition-colors">Testimonials</a></li>
-              <li><a href="#contact" className="hover:text-accent transition-colors">Contact</a></li>
+              <li><a href="/about" className="hover:text-accent transition-colors">About Us</a></li>
+              <li><a href="/attorneys" className="hover:text-accent transition-colors">Our Team</a></li>
+              <li><a href="/locations" className="hover:text-accent transition-colors">Locations</a></li>
+              <li><a href="/contact" className="hover:text-accent transition-colors">Contact</a></li>
             </ul>
           </div>
 
           <div>
-            <h3 className="font-semibold mb-4 text-lg">Legal</h3>
+            <h3 className="font-semibold mb-4 text-lg">Resources</h3>
             <ul className="space-y-2 text-primary-foreground/80">
-              <li><a href="#privacy" className="hover:text-accent transition-colors">Privacy Policy</a></li>
-              <li><a href="#terms" className="hover:text-accent transition-colors">Terms of Service</a></li>
-              <li><a href="#disclaimer" className="hover:text-accent transition-colors">Disclaimer</a></li>
+              <li><a href="/blog" className="hover:text-accent transition-colors">Blog</a></li>
+              <li><a href="/success-stories" className="hover:text-accent transition-colors">Success Stories</a></li>
+              <li><a href="/bankruptcy-calculator" className="hover:text-accent transition-colors">Bankruptcy Calculator</a></li>
+              <li><a href="/faq" className="hover:text-accent transition-colors">FAQ</a></li>
             </ul>
           </div>
         </div>
