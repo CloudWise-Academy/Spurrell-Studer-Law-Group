@@ -40,6 +40,11 @@ import KingsportPersonalInjury from "./pages/locations/KingsportPersonalInjury";
 import Blog from "./pages/Blog";
 import SuccessStories from "./pages/SuccessStories";
 import BankruptcyCalculator from "./pages/BankruptcyCalculator";
+import DisabilityAssessment from "./pages/DisabilityAssessment";
+import InjuryEstimator from "./pages/InjuryEstimator";
+import PrivacyPolicy from "./pages/PrivacyPolicy";
+import TermsOfService from "./pages/TermsOfService";
+import Sitemap from "./pages/Sitemap";
 
 const queryClient = new QueryClient();
 
@@ -86,6 +91,11 @@ const App = () => (
           <Route path="/blog" element={<Blog />} />
           <Route path="/success-stories" element={<SuccessStories />} />
           <Route path="/bankruptcy-calculator" element={<BankruptcyCalculator />} />
+          <Route path="/disability-assessment" element={<DisabilityAssessment />} />
+          <Route path="/injury-estimator" element={<InjuryEstimator />} />
+          <Route path="/privacy-policy" element={<PrivacyPolicy />} />
+          <Route path="/terms-of-service" element={<TermsOfService />} />
+          <Route path="/sitemap" element={<Sitemap />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
         </Routes>
