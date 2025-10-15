@@ -48,6 +48,7 @@ import PrivacyPolicy from "./pages/PrivacyPolicy";
 import TermsOfService from "./pages/TermsOfService";
 import Sitemap from "./pages/Sitemap";
 import OurProcess from "./pages/OurProcess";
+import CostAndFees from "./pages/CostAndFees";
 import { SupportChatbot } from "@/components/SupportChatbot";
 
 const queryClient = new QueryClient();
@@ -80,6 +81,7 @@ const App = () => (
         <Routes>
           <Route path="/" element={<Index />} />
           <Route path="/our-process" element={<OurProcess />} />
+          <Route path="/cost-and-fees" element={<CostAndFees />} />
           <Route path="/about" element={<About />} />
           <Route path="/attorneys" element={<Attorneys />} />
           <Route path="/contact" element={<Contact />} />
