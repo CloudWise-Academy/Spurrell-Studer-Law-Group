@@ -69,10 +69,10 @@ const HashScroll = () => {
 
 const App = () => (
   <QueryClientProvider client={queryClient}>
-    <TooltipProvider>
-      <Toaster />
-      <Sonner />
-      <BrowserRouter>
+    <BrowserRouter>
+      <TooltipProvider>
+        <Toaster />
+        <Sonner />
         <HashScroll />
         <Routes>
           <Route path="/" element={<Index />} />
@@ -121,8 +121,8 @@ const App = () => (
         </Routes>
         {/* Global chat bubble */}
         <SupportChatbot />
-      </BrowserRouter>
-    </TooltipProvider>
+      </TooltipProvider>
+    </BrowserRouter>
   </QueryClientProvider>
 );
 
