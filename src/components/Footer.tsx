@@ -20,6 +20,7 @@ export const Footer = () => {
             <h3 className="font-semibold mb-4 text-lg">Quick Links</h3>
             <ul className="space-y-2 text-primary-foreground/80">
               <li><a href="/about" className="hover:text-accent transition-colors">About Us</a></li>
+              <li><a href="/our-process" className="hover:text-accent transition-colors">Our Process</a></li>
               <li><a href="/attorneys" className="hover:text-accent transition-colors">Our Team</a></li>
               <li><a href="/locations" className="hover:text-accent transition-colors">Locations</a></li>
               <li><a href="/contact" className="hover:text-accent transition-colors">Contact</a></li>

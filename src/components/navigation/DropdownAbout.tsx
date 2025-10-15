@@ -1,4 +1,4 @@
-import { Info, Users, Award } from "lucide-react";
+import { Info, Users, Award, Route } from "lucide-react";
 import { Link } from "react-router-dom";
 
 const aboutLinks = [
@@ -6,6 +6,11 @@ const aboutLinks = [
     icon: Info,
     title: "Our Story",
     link: "/about",
+  },
+  {
+    icon: Route,
+    title: "Our Process",
+    link: "/our-process",
   },
   {
     icon: Users,

@@ -46,6 +46,7 @@ import InjuryEstimator from "./pages/InjuryEstimator";
 import PrivacyPolicy from "./pages/PrivacyPolicy";
 import TermsOfService from "./pages/TermsOfService";
 import Sitemap from "./pages/Sitemap";
+import OurProcess from "./pages/OurProcess";
 import { SupportChatbot } from "@/components/SupportChatbot";
 
 const queryClient = new QueryClient();
@@ -76,6 +77,7 @@ const App = () => (
         <HashScroll />
         <Routes>
           <Route path="/" element={<Index />} />
+          <Route path="/our-process" element={<OurProcess />} />
           <Route path="/about" element={<About />} />
           <Route path="/attorneys" element={<Attorneys />} />
           <Route path="/contact" element={<Contact />} />
