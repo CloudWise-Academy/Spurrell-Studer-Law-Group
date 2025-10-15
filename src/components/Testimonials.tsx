@@ -6,13 +6,13 @@ const testimonials = [
     name: "Jennifer Thompson",
     case: "Personal Injury",
     rating: 5,
-    text: "After my accident, I felt lost. The team fought tirelessly for me and secured a settlement that changed my life. Their professionalism and care were exceptional.",
+    text: "After my accident, I felt lost. The team fought tirelessly for me, answered every question promptly, and secured a settlement that changed my life. Their professionalism and care were exceptional.",
   },
   {
     name: "David Martinez",
     case: "Criminal Defense",
     rating: 5,
-    text: "Facing criminal charges was terrifying. Robert Harrison's expertise and dedication resulted in all charges being dropped. I can't thank him enough.",
+    text: "Facing criminal charges was terrifying. Robert Harrison responded within hours, explained my options honestly, and kept me updated at every turn. All charges were dropped. I can't thank him enough.",
   },
   {
     name: "Susan & James Parker",

@@ -9,21 +9,21 @@ const attorneys = [
     title: "Senior Partner",
     specialization: "Personal Injury & Medical Malpractice",
     image: attorney1,
-    bio: "25+ years of trial experience with over $30M recovered for clients.",
+    bio: "25+ years of trial experience with over $30M recovered for clients. Known for keeping clients informed throughout complex cases.",
   },
   {
     name: "Sarah Mitchell",
     title: "Partner",
     specialization: "Family Law & Estate Planning",
     image: attorney2,
-    bio: "Certified family law specialist with compassionate, results-driven approach.",
+    bio: "Certified family law specialist with compassionate, results-driven approach. Returns all calls within 24 hours.",
   },
   {
     name: "Robert Harrison",
     title: "Partner",
     specialization: "Criminal Defense & Business Law",
     image: attorney3,
-    bio: "Former prosecutor with 30 years defending clients' rights and freedoms.",
+    bio: "Former prosecutor with 30 years defending clients' rights and freedoms. Honest case assessments and strategic communication.",
   },
 ];
 

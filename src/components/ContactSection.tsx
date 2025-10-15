@@ -57,9 +57,9 @@ export const ContactSection = () => {
     <section id="contact" className="py-24 bg-background scroll-mt-28 md:scroll-mt-32">
       <div className="container px-4 mx-auto">
         <div className="text-center mb-16 fade-in">
-          <h2 className="text-4xl md:text-5xl font-bold mb-4">Get Your Free Consultation</h2>
+          <h2 className="text-4xl md:text-5xl font-bold mb-4">Get Your Free Consultation—Fast Response Guaranteed</h2>
           <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
-            Take the first step toward justice. We're here to help.
+            Take the first step toward justice. We respond within 1 hour during business hours and keep you informed every step.
           </p>
         </div>
 
@@ -117,7 +117,7 @@ export const ContactSection = () => {
                 </div>
                 <div>
                   <h3 className="font-semibold mb-1">Call Us</h3>
-                  <p className="text-muted-foreground mb-2">Available 24/7 for emergencies</p>
+                  <p className="text-muted-foreground mb-2">Available 24/7 for emergencies. Honest case assessments—always.</p>
                   <a href="tel:4239286106" className="text-lg font-semibold text-accent hover:underline">
                     (423) 928-6106
                   </a>
@@ -132,7 +132,7 @@ export const ContactSection = () => {
                 </div>
                 <div>
                   <h3 className="font-semibold mb-1">Email Us</h3>
-                  <p className="text-muted-foreground mb-2">We respond within 1 business day</p>
+                  <p className="text-muted-foreground mb-2">Fast, detailed responses within 1 business day</p>
                   <a href="mailto:info@premierlawfirm.com" className="text-accent hover:underline">
                     info@premierlawfirm.com
                   </a>

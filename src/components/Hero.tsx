@@ -21,7 +21,7 @@ export const Hero = () => {
             Trusted Legal Advocacy for Johnson City
           </h1>
           <p className="text-xl md:text-2xl text-primary-foreground/90 mb-8 max-w-2xl mx-auto font-light">
-            Over 50 years of combined experience fighting for justice. Your rights deserve exceptional representation.
+            Over 50 years of combined experience fighting for justice. Your rights deserve exceptional representation—with fast response times and clear communication.
           </p>
           
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
@@ -38,7 +38,7 @@ export const Hero = () => {
           </div>
 
           {/* Trust Indicators */}
-          <div className="mt-16 grid grid-cols-3 gap-8 max-w-2xl mx-auto">
+          <div className="mt-16 grid grid-cols-2 md:grid-cols-4 gap-8 max-w-3xl mx-auto">
             <div className="text-center">
               <div className="text-4xl font-bold text-accent mb-2">50+</div>
               <div className="text-sm text-primary-foreground/80 uppercase tracking-wider">Years Combined</div>
@@ -47,9 +47,13 @@ export const Hero = () => {
               <div className="text-4xl font-bold text-accent mb-2">1,000+</div>
               <div className="text-sm text-primary-foreground/80 uppercase tracking-wider">Cases Won</div>
             </div>
-            <div className="text-center">
+            <div className="text-center border-r md:border-r border-primary-foreground/20">
               <div className="text-4xl font-bold text-accent mb-2">$50M+</div>
               <div className="text-sm text-primary-foreground/80 uppercase tracking-wider">Recovered</div>
+            </div>
+            <div className="text-center">
+              <div className="text-4xl font-bold text-accent mb-2">&lt; 1 HR</div>
+              <div className="text-sm text-primary-foreground/80 uppercase tracking-wider">Response Time</div>
             </div>
           </div>
         </div>

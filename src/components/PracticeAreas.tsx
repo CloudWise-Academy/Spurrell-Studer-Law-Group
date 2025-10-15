@@ -6,31 +6,31 @@ const practiceAreas = [
   {
     icon: Scale,
     title: "Bankruptcy",
-    description: "Fresh start through Chapter 7 and Chapter 13 bankruptcy. Stop foreclosure and eliminate debt.",
+    description: "Quick, compassionate bankruptcy relief through Chapter 7 and Chapter 13. Stop foreclosure and eliminate debt.",
     link: "/bankruptcy",
   },
   {
     icon: Heart,
     title: "Social Security Disability",
-    description: "Fight SSDI denials and get the disability benefits you deserve.",
+    description: "Fight SSDI denials efficiently and get the disability benefits you deserve.",
     link: "/disability",
   },
   {
     icon: Car,
     title: "Personal Injury",
-    description: "Maximum compensation for auto accidents, slip & falls, and workplace injuries.",
+    description: "Maximum compensation for auto accidents, slip & falls, and workplace injuries. We keep you informed every step.",
     link: "/personal-injury",
   },
   {
     icon: Users,
     title: "Family Law",
-    description: "Compassionate guidance through divorce, custody, and family matters.",
+    description: "Compassionate guidance through divorce, custody, and family matters with honest advice.",
     link: "/family-law",
   },
   {
     icon: Briefcase,
     title: "Criminal Defense",
-    description: "Aggressive defense protecting your rights and freedom at every stage.",
+    description: "Aggressive defense protecting your rights and freedom. Fast action at every stage.",
     link: "/criminal-defense",
   },
   {

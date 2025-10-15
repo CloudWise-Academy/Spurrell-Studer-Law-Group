@@ -1,7 +1,7 @@
 import { Navigation } from "@/components/Navigation";
 import { Footer } from "@/components/Footer";
 import { Button } from "@/components/ui/button";
-import { Scale, Award, Users, Target } from "lucide-react";
+import { Scale, Award, Users, Clock } from "lucide-react";
 import { Link } from "react-router-dom";
 
 const About = () => {
@@ -50,7 +50,8 @@ const About = () => {
               <div className="mb-16">
                 <h2 className="text-4xl font-display font-bold mb-6">Our Mission</h2>
                 <p className="text-xl text-muted-foreground leading-relaxed">
-                  To provide accessible, compassionate, and effective legal solutions that empower our clients 
+                  To provide accessible, compassionate, and effective legal solutions with fast response times, 
+                  honest communication, and unwavering dedication to results that empower our clients 
                   to overcome their challenges and move forward with confidence.
                 </p>
               </div>
@@ -70,34 +71,34 @@ const About = () => {
                   </div>
                   <h3 className="text-xl font-semibold mb-3">Deep Local Expertise</h3>
                   <p className="text-muted-foreground">
-                    15+ years serving the Tri-Cities with intimate knowledge of local courts and procedures
+                    15+ years serving the Tri-Cities. We know the courts, judges, and procedures—and we work efficiently.
                   </p>
                 </div>
                 <div className="text-center">
                   <div className="inline-flex p-6 rounded-2xl bg-accent/10 mb-6">
                     <Award className="h-12 w-12 text-accent" />
                   </div>
-                  <h3 className="text-xl font-semibold mb-3">Proven Track Record</h3>
+                  <h3 className="text-xl font-semibold mb-3">Proven Results</h3>
                   <p className="text-muted-foreground">
-                    Thousands of successful cases with millions recovered for our clients
+                    $50M+ recovered for clients. Thousands of successful cases. Compassionate service, aggressive advocacy.
                   </p>
                 </div>
                 <div className="text-center">
                   <div className="inline-flex p-6 rounded-2xl bg-accent/10 mb-6">
                     <Users className="h-12 w-12 text-accent" />
                   </div>
-                  <h3 className="text-xl font-semibold mb-3">Client-Centered Approach</h3>
+                  <h3 className="text-xl font-semibold mb-3">Clear, Honest Communication</h3>
                   <p className="text-muted-foreground">
-                    Personalized attention and clear communication throughout your case
+                    Regular updates, honest case assessments, and realistic expectations. You'll never be left in the dark.
                   </p>
                 </div>
                 <div className="text-center">
                   <div className="inline-flex p-6 rounded-2xl bg-accent/10 mb-6">
-                    <Target className="h-12 w-12 text-accent" />
+                    <Clock className="h-12 w-12 text-accent" />
                   </div>
-                  <h3 className="text-xl font-semibold mb-3">Results-Driven</h3>
+                  <h3 className="text-xl font-semibold mb-3">Fast Response Times</h3>
                   <p className="text-muted-foreground">
-                    Strategic, aggressive advocacy focused on achieving the best possible outcomes
+                    We respond within 1 hour during business hours. Quick action on your case—because time matters.
                   </p>
                 </div>
               </div>
