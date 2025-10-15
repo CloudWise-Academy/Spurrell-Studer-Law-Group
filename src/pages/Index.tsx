@@ -5,10 +5,12 @@ import { AttorneyTeam } from "@/components/AttorneyTeam";
 import { Testimonials } from "@/components/Testimonials";
 import { ContactSection } from "@/components/ContactSection";
 import { Footer } from "@/components/Footer";
+import { OrganizationSchema } from "@/components/SchemaMarkup";
 
 const Index = () => {
   return (
     <div className="min-h-screen">
+      <OrganizationSchema type="localBusiness" />
       <Navigation />
       <main>
         <Hero />

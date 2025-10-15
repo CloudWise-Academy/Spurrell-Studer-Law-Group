@@ -3,6 +3,7 @@ import { Footer } from "@/components/Footer";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
+import { FAQSchema } from "@/components/SchemaMarkup";
 
 const faqCategories = [
   {
@@ -76,8 +77,13 @@ const faqCategories = [
 ];
 
 const FAQ = () => {
+  const allFAQs = faqCategories.flatMap(cat => 
+    cat.questions.map(q => ({ question: q.q, answer: q.a }))
+  );
+
   return (
     <div className="min-h-screen">
+      <FAQSchema faqs={allFAQs} />
       <Navigation />
       <main className="pt-20">
         {/* Hero Section */}

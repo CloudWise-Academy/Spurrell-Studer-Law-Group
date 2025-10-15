@@ -4,6 +4,7 @@ import { TooltipProvider } from "@/components/ui/tooltip";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { BrowserRouter, Routes, Route, useLocation } from "react-router-dom";
 import { useEffect } from "react";
+import { HelmetProvider } from "react-helmet-async";
 import Index from "./pages/Index";
 import NotFound from "./pages/NotFound";
 import About from "./pages/About";
@@ -71,10 +72,11 @@ const HashScroll = () => {
 const App = () => (
   <QueryClientProvider client={queryClient}>
     <BrowserRouter>
-      <TooltipProvider>
-        <Toaster />
-        <Sonner />
-        <HashScroll />
+      <HelmetProvider>
+        <TooltipProvider>
+          <Toaster />
+          <Sonner />
+          <HashScroll />
         <Routes>
           <Route path="/" element={<Index />} />
           <Route path="/our-process" element={<OurProcess />} />
@@ -123,7 +125,8 @@ const App = () => (
         </Routes>
         {/* Global chat bubble */}
         <SupportChatbot />
-      </TooltipProvider>
+        </TooltipProvider>
+      </HelmetProvider>
     </BrowserRouter>
   </QueryClientProvider>
 );

@@ -4,10 +4,20 @@ import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { Shield, FileText, CheckCircle2 } from "lucide-react";
 import { Link } from "react-router-dom";
+import { ServiceSchema, BreadcrumbSchema } from "@/components/SchemaMarkup";
 
 const Bankruptcy = () => {
   return (
     <div className="min-h-screen">
+      <ServiceSchema 
+        name="Bankruptcy Law Services"
+        description="Expert bankruptcy representation for Chapter 7 and Chapter 13 cases in Johnson City, Bristol, and Kingsport, TN."
+        serviceType="Bankruptcy Law"
+      />
+      <BreadcrumbSchema items={[
+        { name: "Home", url: "/" },
+        { name: "Bankruptcy", url: "/bankruptcy" }
+      ]} />
       <Navigation />
       <main className="pt-20">
         {/* Hero Section */}
