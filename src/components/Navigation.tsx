@@ -1,14 +1,12 @@
 import { useState, useEffect } from "react";
 import { Button } from "@/components/ui/button";
-import { Scale, Menu, X, Phone, ChevronDown } from "lucide-react";
+import { Scale, Menu, X, ChevronDown } from "lucide-react";
 import { Link, useLocation } from "react-router-dom";
 import {
-  NavigationMenu,
-  NavigationMenuContent,
-  NavigationMenuItem,
-  NavigationMenuList,
-  NavigationMenuTrigger,
-} from "@/components/ui/navigation-menu";
+  HoverCard,
+  HoverCardTrigger,
+  HoverCardContent,
+} from "@/components/ui/hover-card";
 import {
   Accordion,
   AccordionContent,
@@ -56,46 +54,58 @@ export const Navigation = () => {
           </Link>
 
           {/* Desktop Navigation */}
-          <div className="hidden md:flex items-center gap-8">
-            <NavigationMenu>
-              <NavigationMenuList>
-                <NavigationMenuItem>
-                  <NavigationMenuTrigger className="font-medium text-foreground hover:text-accent">
-                    Practice Areas
-                  </NavigationMenuTrigger>
-                  <NavigationMenuContent>
-                    <MegaMenuPracticeAreas />
-                  </NavigationMenuContent>
-                </NavigationMenuItem>
+          <div className="hidden md:flex items-center gap-6">
+            {/* Practice Areas */}
+            <HoverCard openDelay={50} closeDelay={100}>
+              <HoverCardTrigger asChild>
+                <button className="group inline-flex h-10 items-center justify-center rounded-md px-4 text-sm font-medium text-foreground hover:text-accent transition-colors">
+                  Practice Areas
+                  <ChevronDown className="ml-1 h-3 w-3 transition duration-200 group-data-[state=open]:rotate-180" />
+                </button>
+              </HoverCardTrigger>
+              <HoverCardContent side="bottom" align="start" sideOffset={6} className="p-0 w-[600px]">
+                <MegaMenuPracticeAreas />
+              </HoverCardContent>
+            </HoverCard>
 
-                <NavigationMenuItem>
-                  <NavigationMenuTrigger className="font-medium text-foreground hover:text-accent">
-                    Locations
-                  </NavigationMenuTrigger>
-                  <NavigationMenuContent>
-                    <MegaMenuLocations />
-                  </NavigationMenuContent>
-                </NavigationMenuItem>
+            {/* Locations */}
+            <HoverCard openDelay={50} closeDelay={100}>
+              <HoverCardTrigger asChild>
+                <button className="group inline-flex h-10 items-center justify-center rounded-md px-4 text-sm font-medium text-foreground hover:text-accent transition-colors">
+                  Locations
+                  <ChevronDown className="ml-1 h-3 w-3 transition duration-200 group-data-[state=open]:rotate-180" />
+                </button>
+              </HoverCardTrigger>
+              <HoverCardContent side="bottom" align="start" sideOffset={6} className="p-0 w-[500px]">
+                <MegaMenuLocations />
+              </HoverCardContent>
+            </HoverCard>
 
-                <NavigationMenuItem>
-                  <NavigationMenuTrigger className="font-medium text-foreground hover:text-accent">
-                    Resources
-                  </NavigationMenuTrigger>
-                  <NavigationMenuContent>
-                    <DropdownResources />
-                  </NavigationMenuContent>
-                </NavigationMenuItem>
+            {/* Resources */}
+            <HoverCard openDelay={50} closeDelay={100}>
+              <HoverCardTrigger asChild>
+                <button className="group inline-flex h-10 items-center justify-center rounded-md px-4 text-sm font-medium text-foreground hover:text-accent transition-colors">
+                  Resources
+                  <ChevronDown className="ml-1 h-3 w-3 transition duration-200 group-data-[state=open]:rotate-180" />
+                </button>
+              </HoverCardTrigger>
+              <HoverCardContent side="bottom" align="start" sideOffset={6} className="p-0 w-[280px]">
+                <DropdownResources />
+              </HoverCardContent>
+            </HoverCard>
 
-                <NavigationMenuItem>
-                  <NavigationMenuTrigger className="font-medium text-foreground hover:text-accent">
-                    About
-                  </NavigationMenuTrigger>
-                  <NavigationMenuContent>
-                    <DropdownAbout />
-                  </NavigationMenuContent>
-                </NavigationMenuItem>
-              </NavigationMenuList>
-            </NavigationMenu>
+            {/* About */}
+            <HoverCard openDelay={50} closeDelay={100}>
+              <HoverCardTrigger asChild>
+                <button className="group inline-flex h-10 items-center justify-center rounded-md px-4 text-sm font-medium text-foreground hover:text-accent transition-colors">
+                  About
+                  <ChevronDown className="ml-1 h-3 w-3 transition duration-200 group-data-[state=open]:rotate-180" />
+                </button>
+              </HoverCardTrigger>
+              <HoverCardContent side="bottom" align="start" sideOffset={6} className="p-0 w-auto">
+                <DropdownAbout />
+              </HoverCardContent>
+            </HoverCard>
 
             <Link
               to="/contact"
