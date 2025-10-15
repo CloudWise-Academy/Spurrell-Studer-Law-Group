@@ -47,6 +47,29 @@ const Bankruptcy = () => {
           </div>
         </section>
 
+        {/* Why Clients Choose Us */}
+        <section className="py-12 bg-accent/5">
+          <div className="container px-4 mx-auto">
+            <div className="max-w-4xl mx-auto">
+              <h3 className="text-2xl font-display font-bold mb-6 text-center">Our Commitment to You</h3>
+              <div className="grid md:grid-cols-3 gap-6">
+                <div className="text-center">
+                  <div className="text-3xl font-bold text-accent mb-2">&lt; 1 Hour</div>
+                  <p className="text-sm text-muted-foreground">Response during business hours</p>
+                </div>
+                <div className="text-center border-x border-border">
+                  <div className="text-3xl font-bold text-accent mb-2">Same-Day</div>
+                  <p className="text-sm text-muted-foreground">Action on urgent matters</p>
+                </div>
+                <div className="text-center">
+                  <div className="text-3xl font-bold text-accent mb-2">Honest</div>
+                  <p className="text-sm text-muted-foreground">Debt relief guidance—always</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
         {/* Types of Bankruptcy */}
         <section className="py-24 bg-muted/30">
           <div className="container px-4 mx-auto">

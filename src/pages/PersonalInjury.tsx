@@ -72,6 +72,25 @@ const PersonalInjury = () => {
               </div>
             </div>
 
+            {/* Why Clients Choose Us */}
+            <div className="mb-16 bg-muted/30 rounded-2xl p-8">
+              <h3 className="text-2xl font-display font-bold mb-6 text-center">Why Personal Injury Clients Trust Us</h3>
+              <div className="grid md:grid-cols-3 gap-6">
+                <div className="text-center">
+                  <div className="text-3xl font-bold text-accent mb-2">&lt; 1 Hour</div>
+                  <p className="text-sm text-muted-foreground">Response time during business hours</p>
+                </div>
+                <div className="text-center border-x border-border">
+                  <div className="text-3xl font-bold text-accent mb-2">Weekly</div>
+                  <p className="text-sm text-muted-foreground">Case updates—you're never left wondering</p>
+                </div>
+                <div className="text-center">
+                  <div className="text-3xl font-bold text-accent mb-2">100%</div>
+                  <p className="text-sm text-muted-foreground">Honest case assessments from day one</p>
+                </div>
+              </div>
+            </div>
+
             {/* Cases We Handle */}
             <div>
               <h2 className="text-4xl font-display font-bold mb-12 text-center">

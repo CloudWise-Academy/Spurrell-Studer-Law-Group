@@ -32,6 +32,29 @@ const KingsportPersonalInjury = () => {
           </div>
         </section>
 
+        {/* Our Commitment */}
+        <section className="py-12 bg-accent/5">
+          <div className="container px-4 mx-auto">
+            <div className="max-w-4xl mx-auto">
+              <h2 className="text-2xl font-display font-bold mb-6 text-center">Our Commitment to Kingsport Clients</h2>
+              <div className="grid md:grid-cols-3 gap-6 text-center">
+                <div>
+                  <p className="font-semibold text-accent mb-1">Fast Response</p>
+                  <p className="text-sm text-muted-foreground">&lt; 1 hour during business hours</p>
+                </div>
+                <div>
+                  <p className="font-semibold text-accent mb-1">Regular Updates</p>
+                  <p className="text-sm text-muted-foreground">You'll always know your case status</p>
+                </div>
+                <div>
+                  <p className="font-semibold text-accent mb-1">Honest Advice</p>
+                  <p className="text-sm text-muted-foreground">Realistic expectations from day one</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
         <section className="py-24">
           <div className="container px-4 mx-auto">
             <div className="max-w-4xl mx-auto space-y-12">
