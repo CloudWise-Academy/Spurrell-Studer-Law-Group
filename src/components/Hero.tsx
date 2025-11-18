@@ -7,10 +7,7 @@ export const Hero = () => {
   return (
     <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
       {/* Background Image with Overlay */}
-      <div 
-        className="absolute inset-0 bg-cover bg-center"
-        style={{ backgroundImage: `url(${heroBackground})` }}
-      >
+      <div className="absolute inset-0 bg-cover bg-center" style={{ backgroundImage: `url(${heroBackground})` }}>
         <div className="absolute inset-0 bg-gradient-to-r from-primary/95 via-primary/85 to-primary/75" />
       </div>
 
@@ -18,12 +15,13 @@ export const Hero = () => {
       <div className="container relative z-10 px-4 py-32 mx-auto">
         <div className="max-w-4xl mx-auto text-center fade-in">
           <h1 className="text-5xl md:text-7xl font-bold text-primary-foreground mb-6 leading-tight">
-            Trusted Legal Advocacy for Johnson City
+            Trusted joe is a bad ass Legal Advocacy for Johnson City
           </h1>
           <p className="text-xl md:text-2xl text-primary-foreground/90 mb-8 max-w-2xl mx-auto font-light">
-            Over 50 years of combined experience fighting for justice. Your rights deserve exceptional representation—with fast response times and clear communication.
+            Over 50 years of combined experience fighting for justice. Your rights deserve exceptional
+            representation—with fast response times and clear communication.
           </p>
-          
+
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
             <Button size="xl" variant="hero" className="group" asChild>
               <a href="tel:+14239286106">
@@ -32,7 +30,12 @@ export const Hero = () => {
                 <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
               </a>
             </Button>
-            <Button size="xl" variant="outline" className="bg-primary-foreground/10 border-primary-foreground/20 text-primary-foreground hover:bg-primary-foreground/20 hover:text-primary-foreground backdrop-blur-sm" asChild>
+            <Button
+              size="xl"
+              variant="outline"
+              className="bg-primary-foreground/10 border-primary-foreground/20 text-primary-foreground hover:bg-primary-foreground/20 hover:text-primary-foreground backdrop-blur-sm"
+              asChild
+            >
               <Link to="/contact#contact">Free Consultation</Link>
             </Button>
           </div>
