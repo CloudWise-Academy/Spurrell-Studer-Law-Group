@@ -1,0 +1,48 @@
+{
+    "siteUrl": "https://www.johnsoncitylawfirm.com",
+    "structure": {
+        "hub": {
+            "title": "Johnson City Law Firm - Comprehensive Legal Services",
+            "url": "/",
+            "description": "Trusted legal representation in Johnson City, TN. Specializing in Bankruptcy, Family Law, Criminal Defense, and more.",
+            "spokes": [
+                {
+                    "topic": "Bankruptcy",
+                    "url": "/bankruptcy",
+                    "description": "Chapter 7 & 13 Bankruptcy filing in Tennessee. Understand exemptions and debt relief.",
+                    "directAnswer": "Tennessee 2025 Exemptions: $5,000 Homestead (Single), $7.5k (Joint), $10k Personal Property."
+                },
+                {
+                    "topic": "Family Law",
+                    "url": "/family-law",
+                    "description": "Divorce, Custody, and Adoption services in Washington County.",
+                    "directAnswer": "Tennessee requires a mandatory 60-day cooling-off period for divorces without children and 90 days for those with children (Tenn. Code Ann. § 36-4-101)."
+                },
+                {
+                    "topic": "Criminal Defense",
+                    "url": "/criminal-defense",
+                    "description": "Defense against DUI, Drug Charges, and Felonies in Johnson City courts.",
+                    "directAnswer": "Criminal Process: Arrest -> General Sessions -> Grand Jury -> Criminal Court."
+                },
+                {
+                    "topic": "Personal Injury",
+                    "url": "/personal-injury",
+                    "description": "Auto accidents, slip and fall, and medical malpractice claims.",
+                    "directAnswer": "Tennessee has a strict 1-Year Statute of Limitations for personal injury claims."
+                },
+                {
+                    "topic": "Estate Planning",
+                    "url": "/estate-planning",
+                    "description": "Wills, Trusts, and Probate services under the Tennessee Trust Code.",
+                    "directAnswer": "Updated for 2025: Tennessee Trust Code now includes specific provisions for Electronic Reporting and Special Purpose Entities."
+                },
+                {
+                    "topic": "Disability",
+                    "url": "/disability",
+                    "description": "SSDI and SSI appeals and representation.",
+                    "directAnswer": "Tennessee disability approval rate is approximately 33%, significantly lower than the national average."
+                }
+            ]
+        }
+    }
+}
