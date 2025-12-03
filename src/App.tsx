@@ -27,6 +27,8 @@ import WorkplaceInjuries from "./pages/WorkplaceInjuries";
 import WrongfulDeath from "./pages/WrongfulDeath";
 import FamilyLaw from "./pages/FamilyLaw";
 import CriminalDefense from "./pages/CriminalDefense";
+import PoliceAbuse from "@/pages/PoliceAbuse";
+import TennesseeDUI from "@/pages/TennesseeDUI";
 import BusinessLaw from "./pages/BusinessLaw";
 import EstatePlanning from "./pages/EstatePlanning";
 import MedicalMalpractice from "./pages/MedicalMalpractice";
@@ -105,6 +107,8 @@ const App = () => (
             <Route path="/business-law" element={<BusinessLaw />} />
             <Route path="/estate-planning" element={<EstatePlanning />} />
             <Route path="/medical-malpractice" element={<MedicalMalpractice />} />
+            <Route path="/police-abuse" element={<PoliceAbuse />} />
+            <Route path="/blog/tennessee-dui" element={<TennesseeDUI />} />
             <Route path="/locations/johnson-city/bankruptcy" element={<JohnsonCityBankruptcy />} />
             <Route path="/locations/bristol/bankruptcy" element={<BristolBankruptcy />} />
             <Route path="/locations/kingsport/bankruptcy" element={<KingsportBankruptcy />} />

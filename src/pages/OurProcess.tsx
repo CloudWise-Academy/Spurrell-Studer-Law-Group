@@ -18,11 +18,11 @@ const OurProcess = () => {
                 What to Expect: Our Process
               </h1>
               <p className="text-xl text-muted-foreground leading-relaxed mb-8">
-                Transparency from day one. Here's exactly what happens when you choose Premier Law.
+                Transparency from day one. Here's exactly what happens when you choose Spurrell & Studer Law Group.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <Button size="lg" variant="hero" asChild>
-                  <Link to="/contact">Start Your Free Consultation</Link>
+                  <Link to="/contact">Start Your Consultation</Link>
                 </Button>
                 <Button size="lg" variant="outline" asChild>
                   <a href="tel:+14239286106">(423) 928-6106</a>
@@ -87,7 +87,7 @@ const OurProcess = () => {
                     </div>
                     <p className="text-muted-foreground mb-4">
                       Call us, submit a form, or chat with our AI assistant. We'll respond within 1 hour during 
-                      business hours to schedule your free consultation.
+                      business hours to schedule your consultation.
                     </p>
                     <div className="bg-muted/30 p-4 rounded-lg">
                       <p className="text-sm font-semibold mb-2">What happens:</p>
@@ -109,7 +109,7 @@ const OurProcess = () => {
                   </div>
                   <div className="flex-1">
                     <div className="flex items-center gap-3 mb-3">
-                      <h3 className="text-2xl font-display font-bold">Step 2: Free Consultation</h3>
+                      <h3 className="text-2xl font-display font-bold">Step 2: Consultation</h3>
                       <span className="text-sm bg-accent/10 text-accent px-3 py-1 rounded-full font-semibold">
                         45-60 Minutes
                       </span>
@@ -447,12 +447,12 @@ const OurProcess = () => {
             <div className="max-w-3xl mx-auto text-center">
               <h2 className="text-4xl font-display font-bold mb-6">Ready to Get Started?</h2>
               <p className="text-xl text-muted-foreground mb-8">
-                Schedule your free consultation today. We'll respond within 1 hour and walk you through 
+                Schedule your consultation today. We'll respond within 1 hour and walk you through 
                 every step of your case.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <Button size="xl" variant="hero" asChild>
-                  <Link to="/contact">Schedule Free Consultation</Link>
+                  <Link to="/contact">Schedule Consultation</Link>
                 </Button>
                 <Button size="xl" variant="outline" asChild>
                   <a href="tel:+14239286106">Call (423) 928-6106</a>

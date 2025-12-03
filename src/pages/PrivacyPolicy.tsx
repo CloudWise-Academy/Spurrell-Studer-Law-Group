@@ -24,7 +24,7 @@ const PrivacyPolicy = () => {
             <div className="max-w-4xl mx-auto prose prose-lg max-w-none">
               <h2 className="text-3xl font-display font-bold mb-4">Introduction</h2>
               <p className="text-muted-foreground leading-relaxed mb-6">
-                Premier Law Firm ("we," "our," or "us") is committed to protecting your privacy. This Privacy Policy explains 
+                Spurrell & Studer Law Group ("we," "our," or "us") is committed to protecting your privacy. This Privacy Policy explains 
                 how we collect, use, disclose, and safeguard your information when you visit our website or use our services.
               </p>
 
@@ -138,7 +138,7 @@ const PrivacyPolicy = () => {
                 If you have questions about this Privacy Policy or our data practices, please contact us:
               </p>
               <div className="bg-muted/30 p-6 rounded-lg">
-                <p className="text-muted-foreground mb-2"><strong>Premier Law Firm</strong></p>
+                <p className="text-muted-foreground mb-2"><strong>Spurrell & Studer Law Group</strong></p>
                 <p className="text-muted-foreground mb-2">123 Main Street</p>
                 <p className="text-muted-foreground mb-2">Johnson City, TN 37601</p>
                 <p className="text-muted-foreground mb-2">Phone: (423) 555-0123</p>

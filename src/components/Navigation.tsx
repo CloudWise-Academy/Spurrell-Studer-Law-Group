@@ -37,19 +37,18 @@ export const Navigation = () => {
 
   return (
     <nav
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        isScrolled
-          ? "bg-background/95 backdrop-blur-md shadow-lg"
-          : "bg-background/80 backdrop-blur-sm"
-      }`}
+      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300`}
+      style={{
+        backgroundColor: '#e8dfd6',
+        boxShadow: isScrolled ? '0 4px 12px rgba(26, 95, 122, 0.15)' : '0 2px 8px rgba(26, 95, 122, 0.1)'
+      }}
     >
       <div className="container px-4 mx-auto">
-        <div className="flex items-center justify-between h-20">
+        <div className="flex items-center justify-between" style={{ height: '90px' }}>
           {/* Logo */}
           <Link to="/" className="flex items-center gap-2 group">
-            <Scale className="h-8 w-8 text-accent transition-colors" />
-            <span className="text-2xl font-bold text-foreground transition-colors">
-              Premier Law
+            <span className="text-2xl font-bold transition-colors" style={{ color: '#1a5f7a', textDecoration: 'underline', textDecorationColor: '#1a5f7a', textDecorationThickness: '2px', textUnderlineOffset: '4px' }}>
+              Spurrell & Studer Law Group
             </span>
           </Link>
 
@@ -58,64 +57,63 @@ export const Navigation = () => {
             {/* Practice Areas */}
             <HoverCard openDelay={50} closeDelay={100}>
               <HoverCardTrigger asChild>
-                <button className="group inline-flex h-10 items-center justify-center rounded-md px-4 text-sm font-medium text-foreground hover:text-accent transition-colors">
+                <button className="inline-flex items-center justify-center rounded-md px-4 font-medium transition-colors" style={{ color: '#1a5f7a', height: 'auto' }}>
                   Practice Areas
                   <ChevronDown className="ml-1 h-3 w-3 transition duration-200 group-data-[state=open]:rotate-180" />
                 </button>
               </HoverCardTrigger>
-              <HoverCardContent side="bottom" align="start" sideOffset={6} className="p-0 w-[600px]">
-                <MegaMenuPracticeAreas />
-              </HoverCardContent>
-            </HoverCard>
-
-            {/* Locations */}
-            <HoverCard openDelay={50} closeDelay={100}>
-              <HoverCardTrigger asChild>
-                <button className="group inline-flex h-10 items-center justify-center rounded-md px-4 text-sm font-medium text-foreground hover:text-accent transition-colors">
-                  Locations
-                  <ChevronDown className="ml-1 h-3 w-3 transition duration-200 group-data-[state=open]:rotate-180" />
-                </button>
-              </HoverCardTrigger>
-              <HoverCardContent side="bottom" align="start" sideOffset={6} className="p-0 w-[500px]">
-                <MegaMenuLocations />
-              </HoverCardContent>
-            </HoverCard>
-
-            {/* Resources */}
-            <HoverCard openDelay={50} closeDelay={100}>
-              <HoverCardTrigger asChild>
-                <button className="group inline-flex h-10 items-center justify-center rounded-md px-4 text-sm font-medium text-foreground hover:text-accent transition-colors">
-                  Resources
-                  <ChevronDown className="ml-1 h-3 w-3 transition duration-200 group-data-[state=open]:rotate-180" />
-                </button>
-              </HoverCardTrigger>
               <HoverCardContent side="bottom" align="start" sideOffset={6} className="p-0 w-[280px]">
-                <DropdownResources />
-              </HoverCardContent>
-            </HoverCard>
-
-            {/* About */}
-            <HoverCard openDelay={50} closeDelay={100}>
-              <HoverCardTrigger asChild>
-                <button className="group inline-flex h-10 items-center justify-center rounded-md px-4 text-sm font-medium text-foreground hover:text-accent transition-colors">
-                  About
-                  <ChevronDown className="ml-1 h-3 w-3 transition duration-200 group-data-[state=open]:rotate-180" />
-                </button>
-              </HoverCardTrigger>
-              <HoverCardContent side="bottom" align="start" sideOffset={6} className="p-0 w-auto">
-                <DropdownAbout />
+                <div className="flex flex-col gap-1 p-4">
+                  <Link to="/personal-injury" className="px-3 py-2 rounded-md hover:bg-accent/10 transition-colors">
+                    Personal Injury
+                  </Link>
+                  <Link to="/criminal-defense" className="px-3 py-2 rounded-md hover:bg-accent/10 transition-colors">
+                    Criminal Defense
+                  </Link>
+                  <Link to="/family-law" className="px-3 py-2 rounded-md hover:bg-accent/10 transition-colors">
+                    Family Law
+                  </Link>
+                  <Link to="/police-abuse" className="px-3 py-2 rounded-md hover:bg-accent/10 transition-colors">
+                    Police & Jail Abuse
+                  </Link>
+                </div>
               </HoverCardContent>
             </HoverCard>
 
             <Link
+              to="/attorneys"
+              className="font-medium transition-colors"
+              style={{ color: '#1a5f7a' }}
+            >
+              Our Team
+            </Link>
+
+            <Link
+              to="/blog"
+              className="font-medium transition-colors"
+              style={{ color: '#1a5f7a' }}
+            >
+              Blog
+            </Link>
+
+            <Link
+              to="/about"
+              className="font-medium transition-colors"
+              style={{ color: '#1a5f7a' }}
+            >
+              About Us
+            </Link>
+
+            <Link
               to="/contact"
-              className="font-medium text-foreground hover:text-accent transition-colors"
+              className="font-medium transition-colors"
+              style={{ color: '#1a5f7a' }}
             >
               Contact
             </Link>
 
-            <Button variant="hero" asChild>
-              <Link to="/contact#contact">Free Consultation</Link>
+            <Button variant="hero" asChild style={{ backgroundColor: '#1a5f7a', color: 'white' }}>
+              <Link to="/contact#contact">Consultation</Link>
             </Button>
           </div>
 
@@ -135,7 +133,7 @@ export const Navigation = () => {
 
       {/* Mobile Menu */}
       {isMobileMenuOpen && (
-        <div className="md:hidden py-4 bg-background/95 backdrop-blur-md rounded-b-lg shadow-lg">
+        <div className="md:hidden py-4 rounded-b-lg shadow-lg" style={{ backgroundColor: '#e8dfd6' }}>
           <div className="flex flex-col gap-4">
             <Accordion type="single" collapsible className="w-full px-4">
               <AccordionItem value="practice-areas" className="border-b-0">
@@ -235,7 +233,7 @@ export const Navigation = () => {
             </Link>
             <div className="px-4">
               <Button variant="hero" className="w-full" asChild>
-                <Link to="/contact#contact">Free Consultation</Link>
+                <Link to="/contact#contact">Consultation</Link>
               </Button>
             </div>
           </div>

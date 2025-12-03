@@ -24,7 +24,7 @@ const TermsOfService = () => {
             <div className="max-w-4xl mx-auto prose prose-lg max-w-none">
               <h2 className="text-3xl font-display font-bold mb-4">Agreement to Terms</h2>
               <p className="text-muted-foreground leading-relaxed mb-6">
-                By accessing and using the Premier Law Firm website ("Website"), you accept and agree to be bound by these Terms 
+                By accessing and using the Spurrell & Studer Law Group website ("Website"), you accept and agree to be bound by these Terms 
                 of Service ("Terms"). If you do not agree to these Terms, please do not use our Website.
               </p>
 
@@ -74,14 +74,14 @@ const TermsOfService = () => {
 
               <h2 className="text-3xl font-display font-bold mb-4 mt-12">Intellectual Property</h2>
               <p className="text-muted-foreground leading-relaxed mb-6">
-                All content on this Website, including text, graphics, logos, images, and software, is the property of Premier Law 
+                All content on this Website, including text, graphics, logos, images, and software, is the property of Spurrell & Studer Law Group 
                 Firm or its content suppliers and is protected by copyright, trademark, and other intellectual property laws. You 
                 may not reproduce, distribute, modify, or create derivative works without our express written permission.
               </p>
 
               <h2 className="text-3xl font-display font-bold mb-4 mt-12">Limitation of Liability</h2>
               <p className="text-muted-foreground leading-relaxed mb-6">
-                To the fullest extent permitted by law, Premier Law Firm shall not be liable for any indirect, incidental, special, 
+                To the fullest extent permitted by law, Spurrell & Studer Law Group shall not be liable for any indirect, incidental, special, 
                 consequential, or punitive damages arising out of your use of or inability to use the Website, even if we have been 
                 advised of the possibility of such damages. Some jurisdictions do not allow limitations on liability, so these 
                 limitations may not apply to you.
@@ -95,7 +95,7 @@ const TermsOfService = () => {
 
               <h2 className="text-3xl font-display font-bold mb-4 mt-12">Indemnification</h2>
               <p className="text-muted-foreground leading-relaxed mb-6">
-                You agree to indemnify and hold harmless Premier Law Firm, its attorneys, employees, and agents from any claims, 
+                You agree to indemnify and hold harmless Spurrell & Studer Law Group, its attorneys, employees, and agents from any claims, 
                 damages, losses, liabilities, and expenses (including attorneys' fees) arising out of your use of the Website or 
                 violation of these Terms.
               </p>
@@ -124,7 +124,7 @@ const TermsOfService = () => {
                 If you have questions about these Terms of Service, please contact us:
               </p>
               <div className="bg-muted/30 p-6 rounded-lg">
-                <p className="text-muted-foreground mb-2"><strong>Premier Law Firm</strong></p>
+                <p className="text-muted-foreground mb-2"><strong>Spurrell & Studer Law Group</strong></p>
                 <p className="text-muted-foreground mb-2">123 Main Street</p>
                 <p className="text-muted-foreground mb-2">Johnson City, TN 37601</p>
                 <p className="text-muted-foreground mb-2">Phone: (423) 555-0123</p>

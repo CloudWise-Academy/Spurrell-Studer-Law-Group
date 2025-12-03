@@ -12,7 +12,7 @@ export const IntakeForm: React.FC = () => {
     return (
         <form className="space-y-6 bg-white p-8 rounded-xl shadow-lg border border-slate-100">
             <div className="space-y-2">
-                <h3 className="text-2xl font-bold text-slate-900">Free Case Evaluation</h3>
+                <h3 className="text-2xl font-bold text-slate-900">Case Evaluation</h3>
                 <p className="text-slate-500">Tell us about your legal issue. We'll get back to you within 24 hours.</p>
             </div>
 
@@ -86,7 +86,7 @@ export const IntakeForm: React.FC = () => {
             </div>
 
             <Button type="submit" className="w-full text-lg py-6">
-                Get Your Free Consultation
+                Get Your Consultation
             </Button>
         </form>
     );

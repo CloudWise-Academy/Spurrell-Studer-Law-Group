@@ -162,7 +162,7 @@ const Locations = () => {
                 <div className="text-center">
                   <Link to="/contact">
                     <button className="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium ring-offset-background transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 bg-accent text-accent-foreground hover:bg-accent/90 shadow-lg hover:shadow-xl font-semibold h-12 rounded-lg px-8">
-                      Schedule Your Free Consultation
+                      Schedule Your Consultation
                     </button>
                   </Link>
                 </div>

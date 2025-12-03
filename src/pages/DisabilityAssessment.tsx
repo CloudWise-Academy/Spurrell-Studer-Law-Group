@@ -58,7 +58,7 @@ const DisabilityAssessment = () => {
           <div className="space-y-3 mb-6">
             <h4 className="font-semibold">Recommended Next Steps:</h4>
             <ul className="space-y-2 text-muted-foreground">
-              <li>• Schedule a free consultation to review your complete medical records</li>
+              <li>• Schedule a consultation to review your complete medical records</li>
               <li>• Gather all medical documentation from your healthcare providers</li>
               <li>• Document your work history for the past 15 years</li>
               <li>• We'll prepare and file a comprehensive SSDI application</li>
@@ -94,7 +94,7 @@ const DisabilityAssessment = () => {
           </div>
           <Link to="/contact">
             <Button size="lg" variant="hero" className="w-full">
-              Get Free Case Evaluation
+              Get Case Evaluation
             </Button>
           </Link>
         </Card>
@@ -122,7 +122,7 @@ const DisabilityAssessment = () => {
           </div>
           <Link to="/contact">
             <Button size="lg" variant="hero" className="w-full">
-              Schedule Free Consultation
+              Schedule Consultation
             </Button>
           </Link>
         </Card>
@@ -383,7 +383,7 @@ const DisabilityAssessment = () => {
                       <strong>Disclaimer:</strong> This assessment provides general guidance based on common SSDI criteria. 
                       Actual eligibility depends on many factors including specific medical conditions, detailed work history, 
                       age, education, and transferable skills. Results do not constitute legal advice or guarantee approval. 
-                      Schedule a free consultation for a comprehensive evaluation by an experienced disability attorney.
+                      Schedule a consultation for a comprehensive evaluation by an experienced disability attorney.
                     </p>
                   </Card>
                 </div>

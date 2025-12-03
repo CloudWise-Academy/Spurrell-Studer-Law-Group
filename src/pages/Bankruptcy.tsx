@@ -32,7 +32,7 @@ const Bankruptcy = () => {
               </p>
               <Link to="/contact">
                 <Button size="lg" variant="hero">
-                  Free Consultation
+                  Consultation
                 </Button>
               </Link>
             </div>
@@ -157,7 +157,7 @@ const Bankruptcy = () => {
               </Link>
               <Link to="/contact">
                 <Button size="lg" variant="hero">
-                  Schedule Free Consultation
+                  Schedule Consultation
                 </Button>
               </Link>
             </div>

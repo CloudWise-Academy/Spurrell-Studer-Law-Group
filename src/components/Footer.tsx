@@ -8,10 +8,10 @@ export const Footer = () => {
           <div className="md:col-span-2">
             <div className="flex items-center gap-2 mb-4">
               <Scale className="h-8 w-8 text-accent" />
-              <span className="text-2xl font-bold">Premier Law</span>
+              <span className="text-2xl font-bold">Spurrell & Studer Law Group</span>
             </div>
             <p className="text-primary-foreground/80 mb-4 max-w-md">
-              Trusted legal advocates serving Johnson City and surrounding areas for over 50 years. 
+              Trusted legal advocates serving Johnson City and surrounding areas for over 50 years.
               Your rights, our priority.
             </p>
           </div>
@@ -50,7 +50,7 @@ export const Footer = () => {
         <div className="border-t border-primary-foreground/20 pt-8">
           <div className="flex flex-col sm:flex-row justify-between items-center gap-4">
             <p className="text-primary-foreground/60 text-center sm:text-left">
-              © {new Date().getFullYear()} Premier Law Firm. All rights reserved.
+              © {new Date().getFullYear()} Spurrell & Studer Law Group. All rights reserved.
             </p>
             <div className="flex gap-4 text-sm text-primary-foreground/60">
               <a href="/privacy-policy" className="hover:text-accent transition-colors">Privacy Policy</a>

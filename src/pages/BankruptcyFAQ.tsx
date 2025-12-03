@@ -109,12 +109,12 @@ const BankruptcyFAQ = () => {
             <div className="max-w-3xl mx-auto text-center">
               <h2 className="text-4xl font-display font-bold mb-6">Still Have Questions?</h2>
               <p className="text-xl text-muted-foreground mb-8">
-                Every bankruptcy case is unique. Get personalized answers in a free consultation.
+                Every bankruptcy case is unique. Get personalized answers in a consultation.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <Link to="/contact">
                   <Button size="lg" variant="hero">
-                    Schedule Free Consultation
+                    Schedule Consultation
                   </Button>
                 </Link>
                 <Link to="/bankruptcy">

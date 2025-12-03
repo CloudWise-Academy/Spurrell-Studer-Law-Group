@@ -19,7 +19,7 @@ const WorkplaceInjuries = () => {
               </p>
               <Link to="/contact">
                 <Button size="lg" variant="hero">
-                  Free Consultation
+                  Consultation
                 </Button>
               </Link>
             </div>
@@ -144,7 +144,7 @@ const WorkplaceInjuries = () => {
               </p>
               <Link to="/contact">
                 <Button size="lg" variant="hero">
-                  Schedule Your Free Consultation
+                  Schedule Your Consultation
                 </Button>
               </Link>
             </div>

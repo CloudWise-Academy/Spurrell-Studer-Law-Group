@@ -1,125 +1,146 @@
 import { Navigation } from "@/components/Navigation";
-import { Footer } from "@/components/Footer";
+import { PracticeAreaBanner } from "@/components/PracticeAreaBanner";
 import { Button } from "@/components/ui/button";
-import { Card } from "@/components/ui/card";
-import { Scale, Shield, Phone } from "lucide-react";
+import { Shield, Scale, Phone, CheckCircle } from "lucide-react";
 import { Link } from "react-router-dom";
+import "@/styles/practice-areas.css";
 
 const CriminalDefense = () => {
   return (
     <div className="min-h-screen">
       <Navigation />
       <main>
-        {/* Hero Section */}
-        <section className="relative py-32 bg-gradient-to-br from-primary/5 via-background to-accent/5">
-          <div className="container px-4 mx-auto">
-            <div className="max-w-4xl mx-auto text-center fade-in">
-              <div className="inline-flex p-4 mb-6 rounded-2xl bg-primary/10">
-                <Scale className="h-12 w-12 text-primary" />
+        {/* Banner */}
+        <PracticeAreaBanner
+          title="Criminal Defense"
+          subtitle="We aggressively defend individuals charged with a wide range of state and federal crimes."
+          backgroundImage="https://images.unsplash.com/photo-1589391886645-d51941baf7fb?auto=format&fit=crop&w=1600&q=80"
+          icon={Shield}
+        />
+
+        {/* Overview Section */}
+        <section className="content-section practice-area-bg">
+          <div className="container px-4 mx-auto max-w-6xl relative z-10">
+            <div className="grid md:grid-cols-2 gap-12 items-center mb-16">
+              <div>
+                <h2 className="text-4xl font-bold mb-6 text-gray-900">
+                  Proven Success
+                </h2>
+                <p className="text-lg text-gray-700 mb-6 leading-relaxed">
+                  When you have been charged with a crime, experience and compassion matter. You are innocent unless proven guilty, and we have experience ensuring our clients get treated fairly by the government. We aggressively defend individuals charged with a wide range of state and federal crimes from the lowest misdemeanors to the most serious felonies.
+                </p>
+                <p className="text-lg text-gray-700 mb-6 leading-relaxed">
+                  We never make promises we can't keep but there is no doubt we passionately work for our clients and have a successful track record for negotiating plea deals and winning jury and bench trials.
+                </p>
+                <p className="text-lg text-gray-700 leading-relaxed">
+                  Let us help you set the record straight.
+                </p>
               </div>
-              <h1 className="text-5xl md:text-6xl font-display font-bold mb-6">
-                Criminal Defense
-              </h1>
-              <p className="text-xl text-muted-foreground mb-8">
-                Aggressive defense protecting your rights and freedom at every stage
-              </p>
-              <div className="flex gap-4 justify-center">
-                <Button size="xl" asChild>
-                  <Link to="/contact#contact">24/7 Emergency Line</Link>
-                </Button>
-                <Button size="xl" variant="outline" asChild>
-                  <Link to="/">Back to Home</Link>
-                </Button>
+              <div className="space-y-6">
+                <div className="feature-box">
+                  <div className="flex items-start gap-4">
+                    <CheckCircle className="h-8 w-8 text-teal-700 flex-shrink-0 mt-1" />
+                    <div>
+                      <h3 className="font-bold text-xl mb-2 text-gray-900">Open Availability</h3>
+                      <p className="text-gray-600">Emergency legal assistance when you need it most.</p>
+                    </div>
+                  </div>
+                </div>
+                <div className="feature-box">
+                  <div className="flex items-start gap-4">
+                    <Scale className="h-8 w-8 text-teal-700 flex-shrink-0 mt-1" />
+                    <div>
+                      <h3 className="font-bold text-xl mb-2 text-gray-900">Trial-Ready</h3>
+                      <p className="text-gray-600">Proven courtroom experience defending your rights.</p>
+                    </div>
+                  </div>
+                </div>
               </div>
             </div>
           </div>
         </section>
 
-        {/* Overview Section */}
-        <section className="py-24">
-          <div className="container px-4 mx-auto max-w-6xl">
-            <div className="grid md:grid-cols-2 gap-12 items-center mb-16">
-              <div>
-                <h2 className="text-4xl font-display font-bold mb-6">
-                  Your Rights, Our Mission
-                </h2>
-                <p className="text-lg text-muted-foreground mb-6">
-                  When facing criminal charges, the stakes couldn't be higher. Your freedom, reputation, and future are on the line. Our experienced criminal defense attorneys provide aggressive representation from arrest through trial.
-                </p>
-                <p className="text-lg text-muted-foreground">
-                  We challenge every piece of evidence, protect your constitutional rights, and fight tirelessly for the best possible outcome in your case.
-                </p>
+        {/* Stats Section */}
+        <section className="stats-section py-16 relative z-10">
+          <div className="container px-4 mx-auto max-w-6xl relative z-10">
+            <h3 className="text-3xl font-bold mb-10 text-center text-white">Proven Success</h3>
+            <div className="grid md:grid-cols-3 gap-8">
+              <div className="text-center">
+                <div className="text-5xl font-bold text-amber-200 mb-3">100+</div>
+                <p className="text-gray-200 text-lg">Jury trials in civil and criminal cases</p>
               </div>
-              <div className="space-y-4">
-                <Card className="p-6 bg-gradient-subtle">
-                  <div className="flex items-center gap-4">
-                    <Shield className="h-8 w-8 text-primary" />
-                    <div>
-                      <h3 className="font-semibold text-lg">24/7 Availability</h3>
-                      <p className="text-muted-foreground">Emergency legal assistance</p>
-                    </div>
-                  </div>
-                </Card>
-                <Card className="p-6 bg-gradient-subtle">
-                  <div className="flex items-center gap-4">
-                    <Scale className="h-8 w-8 text-primary" />
-                    <div>
-                      <h3 className="font-semibold text-lg">Trial-Ready</h3>
-                      <p className="text-muted-foreground">Proven courtroom experience</p>
-                    </div>
-                  </div>
-                </Card>
+              <div className="text-center border-x border-white/20">
+                <div className="text-5xl font-bold text-amber-200 mb-3">24/7</div>
+                <p className="text-gray-200 text-lg">Emergency legal assistance available</p>
+              </div>
+              <div className="text-center">
+                <div className="text-5xl font-bold text-amber-200 mb-3">Decades</div>
+                <p className="text-gray-200 text-lg">Of combined legal experience</p>
               </div>
             </div>
+          </div>
+        </section>
 
-            {/* Cases We Handle */}
-            <div>
-              <h2 className="text-4xl font-display font-bold mb-12 text-center">
-                Criminal Charges We Defend
-              </h2>
-              <div className="grid md:grid-cols-3 gap-8">
-                {[
-                  "DUI/DWI",
-                  "Drug Offenses",
-                  "Assault & Battery",
-                  "Theft & Burglary",
-                  "Domestic Violence",
-                  "White Collar Crimes",
-                  "Sex Crimes",
-                  "Weapons Charges",
-                  "Juvenile Offenses"
-                ].map((charge, index) => (
-                  <Card key={index} className="p-6 hover-lift border-border/50">
-                    <p className="font-semibold">{charge}</p>
-                  </Card>
-                ))}
-              </div>
+        {/* Cases We Handle */}
+        <section className="content-section section-light">
+          <div className="container px-4 mx-auto max-w-6xl">
+            <h2 className="text-4xl font-bold mb-12 text-center text-gray-900">
+              Criminal Charges We Defend
+            </h2>
+            <div className="grid md:grid-cols-3 gap-6">
+              {[
+                "DUI/DWI",
+                "Drug Offenses",
+                "Assault & Battery",
+                "Theft & Burglary",
+                "Domestic Violence",
+                "White Collar Crimes",
+                "Sex Crimes",
+                "Weapons Charges",
+                "Juvenile Offenses"
+              ].map((charge, index) => (
+                <div key={index} className="practice-card">
+                  <p className="font-bold text-lg text-gray-900">{charge}</p>
+                </div>
+              ))}
             </div>
           </div>
         </section>
 
         {/* CTA Section */}
-        <section id="contact" className="py-24 bg-muted/30">
-          <div className="container px-4 mx-auto max-w-4xl text-center">
-            <Phone className="h-16 w-16 text-primary mx-auto mb-6" />
-            <h2 className="text-4xl font-display font-bold mb-6">
+        <section id="contact" className="section-accent py-20 relative z-10">
+          <div className="container px-4 mx-auto max-w-4xl text-center relative z-10">
+            <Phone className="h-16 w-16 text-teal-700 mx-auto mb-6" />
+            <h2 className="text-4xl font-bold mb-6 text-gray-900">
               Don't Face Criminal Charges Alone
             </h2>
-            <p className="text-xl text-muted-foreground mb-8">
+            <p className="text-xl text-gray-700 mb-8">
               Time is critical. Contact us immediately for aggressive legal defense.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Button size="xl" asChild>
-                <Link to="/contact#contact">Get Legal Help Now</Link>
+              <Button
+                size="lg"
+                className="bg-teal-600 hover:bg-teal-700 text-white px-8 py-6 text-lg font-semibold"
+                asChild
+              >
+                <Link to="/contact">Get Legal Help Now</Link>
               </Button>
-              <Button size="xl" variant="outline" asChild>
-                <a href="tel:+14235551234">(423) 555-1234</a>
+              <Button
+                size="lg"
+                variant="outline"
+                className="border-2 border-gray-900 text-gray-900 hover:bg-gray-900 hover:text-white px-8 py-6 text-lg font-semibold"
+                asChild
+              >
+                <a href="tel:423-926-9421">(423) 926-9421</a>
               </Button>
             </div>
           </div>
         </section>
       </main>
-      <Footer />
+      {/* FOOTER */}
+      <footer className="py-4 text-center" style={{ background: '#1a5f7a', color: 'white' }}>
+        <p className="mb-0">&copy; {new Date().getFullYear()} Spurrell, Studer & Ganger, PLLC. All Rights Reserved.</p>
+      </footer>
     </div>
   );
 };

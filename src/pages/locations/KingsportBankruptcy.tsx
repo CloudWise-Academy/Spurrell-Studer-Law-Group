@@ -25,7 +25,7 @@ const KingsportBankruptcy = () => {
               </p>
               <Link to="/contact">
                 <Button size="lg" variant="hero">
-                  Free Consultation
+                  Consultation
                 </Button>
               </Link>
             </div>
@@ -150,12 +150,12 @@ const KingsportBankruptcy = () => {
             <div className="max-w-3xl mx-auto text-center">
               <h2 className="text-4xl font-display font-bold mb-6">Kingsport Bankruptcy Lawyers Ready to Help</h2>
               <p className="text-xl text-muted-foreground mb-8">
-                Don't let debt ruin your life. Call today for a free bankruptcy consultation with our Kingsport attorneys.
+                Don't let debt ruin your life. Call today for a bankruptcy consultation with our Kingsport attorneys.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <Link to="/contact">
                   <Button size="lg" variant="hero">
-                    Schedule Free Consultation
+                    Schedule Consultation
                   </Button>
                 </Link>
                 <Link to="/bankruptcy">

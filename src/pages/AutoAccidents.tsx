@@ -140,7 +140,7 @@ const AutoAccidents = () => {
               </p>
               <Link to="/contact">
                 <Button size="lg" variant="hero">
-                  Get Your Free Consultation
+                  Get Your Consultation
                 </Button>
               </Link>
             </div>

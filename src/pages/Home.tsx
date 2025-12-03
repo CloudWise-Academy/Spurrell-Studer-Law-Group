@@ -1,319 +1,164 @@
 import React from 'react';
-import { Helmet } from 'react-helmet-async';
-import { DirectAnswer } from '@/components/DirectAnswer';
-import { IntakeForm } from '@/components/IntakeForm';
-import { Button } from '@/components/ui/button';
-import { Link } from 'react-router-dom';
-import { Phone, MapPin, Scale, Shield, Gavel, FileText, Users, HeartPulse } from 'lucide-react';
+import './Home.css';
+import { Navigation } from '@/components/Navigation';
 
 const Home = () => {
-    const schema = {
-        "@context": "https://schema.org",
-        "@type": "LegalService",
-        "name": "Johnson City Law Firm",
-        "image": "https://www.johnsoncitylawfirm.com/logo.png",
-        "@id": "https://www.johnsoncitylawfirm.com",
-        "url": "https://www.johnsoncitylawfirm.com",
-        "telephone": "+1-423-555-0123",
-        "priceRange": "$$",
-        "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "123 Main St",
-            "addressLocality": "Johnson City",
-            "addressRegion": "TN",
-            "postalCode": "37604",
-            "addressCountry": "US"
-        },
-        "geo": {
-            "@type": "GeoCoordinates",
-            "latitude": 36.3134,
-            "longitude": -82.3535
-        },
-        "openingHoursSpecification": {
-            "@type": "OpeningHoursSpecification",
-            "dayOfWeek": [
-                "Monday",
-                "Tuesday",
-                "Wednesday",
-                "Thursday",
-                "Friday"
-            ],
-            "opens": "09:00",
-            "closes": "17:00"
-        },
-        "sameAs": [
-            "https://www.facebook.com/johnsoncitylawfirm",
-            "https://twitter.com/jclawfirm"
-        ]
-    };
-
     return (
-        <div className="min-h-screen bg-slate-50">
-            <Helmet>
-                <title>Johnson City Law Firm | Bankruptcy, Criminal Defense, Family Law TN</title>
-                <meta name="description" content="Trusted Johnson City lawyers for Bankruptcy, Divorce, Criminal Defense, and Personal Injury. Get a free consultation with our experienced Tennessee attorneys." />
-                <script type="application/ld+json">
-                    {JSON.stringify(schema)}
-                </script>
-            </Helmet>
+        <>
+            <Navigation />
 
-            {/* Header */}
-            <header className="bg-white border-b border-slate-200 sticky top-0 z-50">
-                <div className="container mx-auto px-4 h-20 flex items-center justify-between">
-                    <div className="flex items-center gap-2">
-                        <Scale className="h-8 w-8 text-primary" />
-                        <span className="text-2xl font-bold text-slate-900">Johnson City Law</span>
-                    </div>
-                    <nav className="hidden md:flex items-center gap-8">
-                        <Link to="/bankruptcy" className="text-slate-600 hover:text-primary font-medium">Bankruptcy</Link>
-                        <Link to="/family-law" className="text-slate-600 hover:text-primary font-medium">Family Law</Link>
-                        <Link to="/criminal-defense" className="text-slate-600 hover:text-primary font-medium">Criminal Defense</Link>
-                        <Link to="/personal-injury" className="text-slate-600 hover:text-primary font-medium">Personal Injury</Link>
-                    </nav>
-                    <Button className="hidden md:inline-flex">
-                        <Phone className="mr-2 h-4 w-4" /> (423) 555-0123
-                    </Button>
-                </div>
-            </header>
-
-            {/* Hero Section */}
-            <section className="relative bg-slate-900 text-white py-24 overflow-hidden">
-                <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1589829085413-56de8ae18c73?auto=format&fit=crop&q=80')] bg-cover bg-center opacity-10"></div>
-                <div className="container mx-auto px-4 relative z-10">
-                    <div className="max-w-3xl">
-                        <h1 className="text-5xl md:text-6xl font-bold mb-6 leading-tight">
-                            Legal Clarity in <span className="text-primary">Johnson City</span>
-                        </h1>
-                        <p className="text-xl text-slate-300 mb-8 leading-relaxed">
-                            Navigating Tennessee law shouldn't be a mystery. We provide direct answers and aggressive representation for Bankruptcy, Family Law, and Criminal Defense cases in Washington County.
-                        </p>
-                        <div className="flex flex-col sm:flex-row gap-4">
-                            <Button size="lg" className="text-lg px-8">
-                                Free Consultation
-                            </Button>
-                            <Button size="lg" variant="outline" className="text-lg px-8 bg-transparent border-white text-white hover:bg-white hover:text-slate-900">
-                                Practice Areas
-                            </Button>
-                        </div>
-                    </div>
+            {/* HERO */}
+            <section className="hero">
+                <div className="hero-overlay"></div>
+                <div className="container hero-content">
+                    <h1 className="display-4 fw-bold">Fire Power for the Toughest Cases</h1>
+                    <p className="lead mb-4">Spurrell, Studer, & Ganger, PLLC is a team of lawyers who bring a winning approach to difficult cases. You, the client is who we work for.</p>
+                    <a href="#contact" className="btn btn-gold btn-lg px-4">Schedule Consultation</a>
                 </div>
             </section>
 
-            {/* Trust Signals / Stats */}
-            <section className="py-12 bg-white border-b border-slate-100">
-                <div className="container mx-auto px-4 grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
-                    <div>
-                        <div className="text-4xl font-bold text-primary mb-2">20+</div>
-                        <div className="text-slate-600">Years Experience</div>
-                    </div>
-                    <div>
-                        <div className="text-4xl font-bold text-primary mb-2">1000+</div>
-                        <div className="text-slate-600">Cases Handled</div>
-                    </div>
-                    <div>
-                        <div className="text-4xl font-bold text-primary mb-2">98%</div>
-                        <div className="text-slate-600">Client Satisfaction</div>
-                    </div>
-                    <div>
-                        <div className="text-4xl font-bold text-primary mb-2">24/7</div>
-                        <div className="text-slate-600">Support Available</div>
-                    </div>
-                </div>
-            </section>
+            {/* PRACTICE AREAS */}
+            <section id="services" className="py-5">
+                <div className="container">
+                    <h2 className="section-title mb-4">Practice Areas</h2>
 
-            {/* Practice Areas Hub */}
-            <section className="py-20 bg-slate-50">
-                <div className="container mx-auto px-4">
-                    <div className="text-center max-w-2xl mx-auto mb-16">
-                        <h2 className="text-3xl font-bold text-slate-900 mb-4">Practice Areas</h2>
-                        <p className="text-slate-600">
-                            Specialized legal representation for the issues that matter most to Johnson City residents.
-                        </p>
-                    </div>
-
-                    <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-                        {/* Bankruptcy */}
-                        <div className="bg-white p-8 rounded-xl shadow-sm hover:shadow-md transition-shadow border border-slate-100">
-                            <div className="h-12 w-12 bg-blue-100 rounded-lg flex items-center justify-center mb-6">
-                                <FileText className="h-6 w-6 text-blue-600" />
-                            </div>
-                            <h3 className="text-xl font-bold text-slate-900 mb-3">Bankruptcy</h3>
-                            <p className="text-slate-600 mb-6">
-                                Stop creditor harassment and protect your assets under Chapter 7 or 13.
-                            </p>
-                            <DirectAnswer
-                                title="TN Exemptions 2025"
-                                answer="$5,000 Homestead (Single), $7.5k (Joint), $10k Personal Property."
-                            />
-                            <Link to="/bankruptcy" className="text-primary font-semibold hover:underline">Learn More &rarr;</Link>
-                        </div>
-
-                        {/* Family Law */}
-                        <div className="bg-white p-8 rounded-xl shadow-sm hover:shadow-md transition-shadow border border-slate-100">
-                            <div className="h-12 w-12 bg-rose-100 rounded-lg flex items-center justify-center mb-6">
-                                <Users className="h-6 w-6 text-rose-600" />
-                            </div>
-                            <h3 className="text-xl font-bold text-slate-900 mb-3">Family Law</h3>
-                            <p className="text-slate-600 mb-6">
-                                Compassionate guidance for divorce, custody, and adoption proceedings.
-                            </p>
-                            <DirectAnswer
-                                title="Divorce Cooling-Off Period"
-                                answer="60 days without children, 90 days with children (Tenn. Code Ann. § 36-4-101)."
-                            />
-                            <Link to="/family-law" className="text-primary font-semibold hover:underline">Learn More &rarr;</Link>
-                        </div>
-
-                        {/* Criminal Defense */}
-                        <div className="bg-white p-8 rounded-xl shadow-sm hover:shadow-md transition-shadow border border-slate-100">
-                            <div className="h-12 w-12 bg-slate-100 rounded-lg flex items-center justify-center mb-6">
-                                <Gavel className="h-6 w-6 text-slate-600" />
-                            </div>
-                            <h3 className="text-xl font-bold text-slate-900 mb-3">Criminal Defense</h3>
-                            <p className="text-slate-600 mb-6">
-                                Aggressive defense for DUI, drug charges, and felonies in Washington County.
-                            </p>
-                            <DirectAnswer
-                                title="Criminal Process"
-                                answer="Arrest -> General Sessions -> Grand Jury -> Criminal Court."
-                            />
-                            <Link to="/criminal-defense" className="text-primary font-semibold hover:underline">Learn More &rarr;</Link>
-                        </div>
-
-                        {/* Personal Injury */}
-                        <div className="bg-white p-8 rounded-xl shadow-sm hover:shadow-md transition-shadow border border-slate-100">
-                            <div className="h-12 w-12 bg-amber-100 rounded-lg flex items-center justify-center mb-6">
-                                <HeartPulse className="h-6 w-6 text-amber-600" />
-                            </div>
-                            <h3 className="text-xl font-bold text-slate-900 mb-3">Personal Injury</h3>
-                            <p className="text-slate-600 mb-6">
-                                Recover compensation for auto accidents, slips, and medical malpractice.
-                            </p>
-                            <DirectAnswer
-                                title="Statute of Limitations"
-                                answer="Tennessee has a strict 1-Year Statute of Limitations for personal injury claims."
-                            />
-                            <Link to="/personal-injury" className="text-primary font-semibold hover:underline">Learn More &rarr;</Link>
-                        </div>
-
-                        {/* Estate Planning */}
-                        <div className="bg-white p-8 rounded-xl shadow-sm hover:shadow-md transition-shadow border border-slate-100">
-                            <div className="h-12 w-12 bg-emerald-100 rounded-lg flex items-center justify-center mb-6">
-                                <Shield className="h-6 w-6 text-emerald-600" />
-                            </div>
-                            <h3 className="text-xl font-bold text-slate-900 mb-3">Estate Planning</h3>
-                            <p className="text-slate-600 mb-6">
-                                Secure your legacy with Wills, Trusts, and Probate services.
-                            </p>
-                            <DirectAnswer
-                                title="TN Trust Code 2025"
-                                answer="Now includes provisions for Electronic Reporting and Special Purpose Entities."
-                            />
-                            <Link to="/estate-planning" className="text-primary font-semibold hover:underline">Learn More &rarr;</Link>
-                        </div>
-
-                        {/* Disability */}
-                        <div className="bg-white p-8 rounded-xl shadow-sm hover:shadow-md transition-shadow border border-slate-100">
-                            <div className="h-12 w-12 bg-indigo-100 rounded-lg flex items-center justify-center mb-6">
-                                <Scale className="h-6 w-6 text-indigo-600" />
-                            </div>
-                            <h3 className="text-xl font-bold text-slate-900 mb-3">Disability</h3>
-                            <p className="text-slate-600 mb-6">
-                                Fighting for your SSDI and SSI benefits when you can't work.
-                            </p>
-                            <DirectAnswer
-                                title="Approval Rates"
-                                answer="TN approval rate is ~33%, significantly lower than the national average."
-                            />
-                            <Link to="/disability" className="text-primary font-semibold hover:underline">Learn More &rarr;</Link>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            {/* Contact / Intake Section */}
-            <section className="py-20 bg-white">
-                <div className="container mx-auto px-4">
-                    <div className="flex flex-col lg:flex-row gap-16 items-start">
-                        <div className="flex-1">
-                            <h2 className="text-3xl font-bold text-slate-900 mb-6">
-                                Get the Legal Help You Need Today
-                            </h2>
-                            <p className="text-lg text-slate-600 mb-8 leading-relaxed">
-                                Don't face the legal system alone. Our experienced attorneys are ready to fight for your rights.
-                                Fill out the form to get a free, confidential case evaluation.
-                            </p>
-
-                            <div className="space-y-6">
-                                <div className="flex items-start gap-4">
-                                    <div className="h-10 w-10 bg-primary/10 rounded-full flex items-center justify-center shrink-0">
-                                        <MapPin className="h-5 w-5 text-primary" />
-                                    </div>
-                                    <div>
-                                        <h4 className="font-bold text-slate-900">Visit Our Office</h4>
-                                        <p className="text-slate-600">123 Main St, Johnson City, TN 37604</p>
-                                    </div>
+                    <div className="row g-4 mt-3">
+                        <div className="col-md-3">
+                            <a href="/personal-injury" className="text-decoration-none">
+                                <div className="card service-card p-4 text-center h-100">
+                                    <i className="fas fa-heart-pulse fa-3x text-primary mb-3"></i>
+                                    <h5 className="fw-bold">Personal Injury</h5>
+                                    <p>We know how to battle with insurance companies to get you the highest settlement possible.</p>
                                 </div>
-
-                                <div className="flex items-start gap-4">
-                                    <div className="h-10 w-10 bg-primary/10 rounded-full flex items-center justify-center shrink-0">
-                                        <Phone className="h-5 w-5 text-primary" />
-                                    </div>
-                                    <div>
-                                        <h4 className="font-bold text-slate-900">Call Us 24/7</h4>
-                                        <p className="text-slate-600">(423) 555-0123</p>
-                                    </div>
-                                </div>
-                            </div>
+                            </a>
                         </div>
 
-                        <div className="flex-1 w-full">
-                            <IntakeForm />
+                        <div className="col-md-3">
+                            <a href="/criminal-defense" className="text-decoration-none">
+                                <div className="card service-card p-4 text-center h-100">
+                                    <i className="fas fa-gavel fa-3x text-primary mb-3"></i>
+                                    <h5 className="fw-bold">Criminal Defense</h5>
+                                    <p>We aggressively defend individuals charged with a wide range of state and federal crimes.</p>
+                                </div>
+                            </a>
+                        </div>
+
+                        <div className="col-md-3">
+                            <a href="/family-law" className="text-decoration-none">
+                                <div className="card service-card p-4 text-center h-100">
+                                    <i className="fas fa-users fa-3x text-primary mb-3"></i>
+                                    <h5 className="fw-bold">Divorce & Family Law</h5>
+                                    <p>We handle everything from establishing paternity and child support to complex divorces.</p>
+                                </div>
+                            </a>
+                        </div>
+
+                        <div className="col-md-3">
+                            <a href="/police-abuse" className="text-decoration-none">
+                                <div className="card service-card p-4 text-center h-100">
+                                    <i className="fas fa-shield-alt fa-3x text-primary mb-3"></i>
+                                    <h5 className="fw-bold">Police & Jail Abuse</h5>
+                                    <p>We aim to hold public officials and law enforcement officers accountable for abuse and neglect.</p>
+                                </div>
+                            </a>
                         </div>
                     </div>
                 </div>
             </section>
 
-            {/* Footer */}
-            <footer className="bg-slate-900 text-slate-400 py-12">
-                <div className="container mx-auto px-4">
-                    <div className="grid md:grid-cols-4 gap-8 mb-8">
-                        <div>
-                            <h4 className="text-white font-bold text-lg mb-4">Johnson City Law</h4>
-                            <p className="text-sm">
-                                Dedicated to serving the people of East Tennessee with integrity and aggressive representation.
-                            </p>
-                        </div>
-                        <div>
-                            <h4 className="text-white font-bold text-lg mb-4">Practice Areas</h4>
-                            <ul className="space-y-2 text-sm">
-                                <li><Link to="/bankruptcy" className="hover:text-white">Bankruptcy</Link></li>
-                                <li><Link to="/family-law" className="hover:text-white">Family Law</Link></li>
-                                <li><Link to="/criminal-defense" className="hover:text-white">Criminal Defense</Link></li>
-                                <li><Link to="/personal-injury" className="hover:text-white">Personal Injury</Link></li>
+            {/* ABOUT */}
+            <section id="about" className="py-5 bg-light">
+                <div className="container">
+                    <h2 className="section-title mb-4">About Our Firm</h2>
+
+                    <div className="row align-items-center">
+                        <div className="col-md-6">
+                            <p>Spurrell, Studer, & Ganger, PLLC is a team of lawyers who bring a winning approach to difficult cases. You, the client is who we work for. You can expect us to be easy to communicate with, knowledgeable and relentless in the courtroom.</p>
+                            <p>Whether your case involves litigation over an accident or injury, a divorce or other family crisis or defense of a criminal charge, we are here for you.</p>
+
+                            <ul className="mt-3">
+                                <li>Easy to communicate with</li>
+                                <li>Knowledgeable and relentless</li>
+                                <li>Winning approach to difficult cases</li>
                             </ul>
                         </div>
-                        <div>
-                            <h4 className="text-white font-bold text-lg mb-4">Resources</h4>
-                            <ul className="space-y-2 text-sm">
-                                <li><Link to="/blog" className="hover:text-white">Legal Blog</Link></li>
-                                <li><Link to="/faq" className="hover:text-white">FAQ</Link></li>
-                                <li><Link to="/sitemap" className="hover:text-white">Sitemap</Link></li>
-                            </ul>
+
+                        <div className="col-md-6">
+                            <img src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=900&q=60"
+                                className="img-fluid rounded shadow" alt="Law Office" />
                         </div>
-                        <div>
-                            <h4 className="text-white font-bold text-lg mb-4">Contact</h4>
-                            <p className="text-sm mb-2">123 Main St</p>
-                            <p className="text-sm mb-2">Johnson City, TN 37604</p>
-                            <p className="text-sm">(423) 555-0123</p>
-                        </div>
-                    </div>
-                    <div className="border-t border-slate-800 pt-8 text-center text-sm">
-                        &copy; {new Date().getFullYear()} Johnson City Law Firm. All rights reserved.
                     </div>
                 </div>
+            </section>
+
+            {/* ATTORNEYS */}
+            <section id="team" className="py-5">
+                <div className="container">
+                    <h2 className="section-title mb-4">Our Attorneys</h2>
+
+                    <div className="row g-4 justify-content-center">
+                        <div className="col-md-4">
+                            <div className="card attorney-card p-3 text-center h-100">
+                                <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&q=80&w=220&h=220" className="rounded-circle mx-auto mb-3" width="140" alt="Don Spurrell" />
+                                <h5 className="fw-bold">Don Spurrell</h5>
+                                <p>Partner</p>
+                                <p className="small text-muted">Comprehensive training as a trial attorney. Tried over a hundred jury trials in civil and criminal cases.</p>
+                            </div>
+                        </div>
+
+                        <div className="col-md-4">
+                            <div className="card attorney-card p-3 text-center h-100">
+                                <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=220&h=220" className="rounded-circle mx-auto mb-3" width="140" alt="Grace Studer" />
+                                <h5 className="fw-bold">Grace Studer</h5>
+                                <p>Partner</p>
+                                <p className="small text-muted">Graduated with magna cum laude honors. Handles injury, accident, and family law cases.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            {/* CONTACT */}
+            <section id="contact" className="py-5 bg-light">
+                <div className="container">
+                    <h2 className="section-title mb-4">Contact Us</h2>
+
+                    <div className="row">
+                        <div className="col-md-6 mb-4">
+                            <form className="p-4 bg-white shadow-sm rounded">
+                                <div className="mb-3">
+                                    <label className="form-label">Name</label>
+                                    <input className="form-control" placeholder="Your Name" />
+                                </div>
+                                <div className="mb-3">
+                                    <label className="form-label">Email</label>
+                                    <input className="form-control" placeholder="Email Address" />
+                                </div>
+                                <div className="mb-3">
+                                    <label className="form-label">Message</label>
+                                    <textarea className="form-control" rows={4} placeholder="Your Message"></textarea>
+                                </div>
+                                <button className="btn btn-primary px-4">Send</button>
+                            </form>
+                        </div>
+
+                        <div className="col-md-6">
+                            <h5 className="fw-bold">Office Location</h5>
+                            <p>128 East Market Street, Johnson City, TN</p>
+                            <h5 className="fw-bold mt-4">Phone</h5>
+                            <p><a href="tel:423-926-9421" className="text-decoration-none text-dark"><i className="fas fa-phone me-2"></i> 423-926-9421</a></p>
+                            <h5 className="fw-bold mt-4">Email</h5>
+                            <p><a href="mailto:grace@johnsoncitylegal.com" className="text-decoration-none text-dark"><i className="fas fa-envelope me-2"></i> grace@johnsoncitylegal.com</a></p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            {/* FOOTER */}
+            <footer className="py-4 text-center" style={{ background: '#1a5f7a', color: 'white' }}>
+                <p className="mb-0">&copy; {new Date().getFullYear()} Spurrell, Studer & Ganger, PLLC. All Rights Reserved.</p>
             </footer>
-        </div>
+        </>
     );
 };
 

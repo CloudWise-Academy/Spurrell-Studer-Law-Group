@@ -37,7 +37,7 @@ export const ContactSection = () => {
 
       toast({
         title: "Request Submitted",
-        description: "We'll contact you within 1 hour during business hours.",
+        description: "We'll get back to you during business hours.",
       });
 
       formRef.current?.reset();
@@ -61,7 +61,7 @@ export const ContactSection = () => {
             Ready to Get Started?
           </h2>
           <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
-            Fill out the form and we'll get back to you within 1 hour during business hours. Or give us a call—we're here to help.
+            Fill out the form and we'll get back to you during business hours. Or give us a call—we're here to help.
           </p>
         </div>
 
@@ -73,49 +73,49 @@ export const ContactSection = () => {
                 <div className="grid md:grid-cols-2 gap-6">
                   <div>
                     <label className="block text-sm font-medium mb-2 text-foreground">First Name *</label>
-                    <Input 
-                      name="firstName" 
-                      placeholder="John" 
-                      required 
+                    <Input
+                      name="firstName"
+                      placeholder="John"
+                      required
                       className="h-12 rounded-lg"
                     />
                   </div>
                   <div>
                     <label className="block text-sm font-medium mb-2 text-foreground">Last Name *</label>
-                    <Input 
-                      name="lastName" 
-                      placeholder="Doe" 
-                      required 
+                    <Input
+                      name="lastName"
+                      placeholder="Doe"
+                      required
                       className="h-12 rounded-lg"
                     />
                   </div>
                 </div>
-                
+
                 <div>
                   <label className="block text-sm font-medium mb-2 text-foreground">Email *</label>
-                  <Input 
-                    name="email" 
-                    type="email" 
-                    placeholder="john.doe@example.com" 
-                    required 
+                  <Input
+                    name="email"
+                    type="email"
+                    placeholder="john.doe@example.com"
+                    required
                     className="h-12 rounded-lg"
                   />
                 </div>
-                
+
                 <div>
                   <label className="block text-sm font-medium mb-2 text-foreground">Phone Number *</label>
-                  <Input 
-                    name="phone" 
-                    type="tel" 
-                    placeholder="(423) 555-0123" 
-                    required 
+                  <Input
+                    name="phone"
+                    type="tel"
+                    placeholder="(423) 555-0123"
+                    required
                     className="h-12 rounded-lg"
                   />
                 </div>
-                
+
                 <div>
                   <label className="block text-sm font-medium mb-2 text-foreground">Tell Us About Your Case *</label>
-                  <Textarea 
+                  <Textarea
                     name="message"
                     placeholder="Share some details about your legal matter and how we can help you..."
                     className="min-h-40 rounded-lg resize-none"
@@ -123,16 +123,16 @@ export const ContactSection = () => {
                   />
                 </div>
 
-                <Button 
-                  type="submit" 
-                  size="lg" 
-                  variant="hero" 
-                  className="w-full h-14 text-lg rounded-lg" 
+                <Button
+                  type="submit"
+                  size="lg"
+                  variant="hero"
+                  className="w-full h-14 text-lg rounded-lg"
                   disabled={isSubmitting}
                 >
-                  {isSubmitting ? "Sending..." : "Get Your Free Consultation"}
+                  {isSubmitting ? "Sending..." : "Get Your Consultation"}
                 </Button>
-                
+
                 <p className="text-sm text-muted-foreground text-center">
                   By submitting, you agree to our Terms of Service and Privacy Policy
                 </p>
@@ -144,7 +144,7 @@ export const ContactSection = () => {
           <div className="lg:col-span-2 space-y-6">
             <div className="bg-gradient-to-br from-accent/10 to-primary/5 rounded-2xl p-8 border border-accent/20">
               <h3 className="text-2xl font-bold mb-6">Get In Touch</h3>
-              
+
               <div className="space-y-6">
                 <div className="flex items-start gap-4">
                   <div className="p-3 rounded-xl bg-background/80 shadow-sm">
@@ -152,8 +152,8 @@ export const ContactSection = () => {
                   </div>
                   <div>
                     <p className="text-sm text-muted-foreground mb-1">Call us now</p>
-                    <a href="tel:+14235550123" className="text-lg font-semibold text-foreground hover:text-accent transition-colors">
-                      (423) 555-0123
+                    <a href="tel:+14239269421" className="text-lg font-semibold text-foreground hover:text-accent transition-colors">
+                      (423) 926-9421
                     </a>
                   </div>
                 </div>
@@ -164,8 +164,8 @@ export const ContactSection = () => {
                   </div>
                   <div>
                     <p className="text-sm text-muted-foreground mb-1">Email us</p>
-                    <a href="mailto:info@premierlaw.com" className="text-lg font-semibold text-foreground hover:text-accent transition-colors break-all">
-                      info@premierlaw.com
+                    <a href="mailto:grace@johnsoncitylegal.com" className="text-lg font-semibold text-foreground hover:text-accent transition-colors break-all">
+                      grace@johnsoncitylegal.com
                     </a>
                   </div>
                 </div>
@@ -177,8 +177,8 @@ export const ContactSection = () => {
                   <div>
                     <p className="text-sm text-muted-foreground mb-1">Visit us</p>
                     <address className="not-italic text-foreground/90">
-                      123 Main Street<br />
-                      Johnson City, TN 37601
+                      128 East Market Street<br />
+                      Johnson City, TN 37604
                     </address>
                   </div>
                 </div>
@@ -204,7 +204,7 @@ export const ContactSection = () => {
                 Fast Response Guarantee
               </h4>
               <p className="text-sm text-muted-foreground">
-                We respond to all inquiries within 1 hour during business hours. Your case matters to us.
+                We respond to all inquiries during business hours. Your case matters to us.
               </p>
             </Card>
           </div>

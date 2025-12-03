@@ -25,7 +25,7 @@ const KingsportDisability = () => {
               </p>
               <Link to="/contact">
                 <Button size="lg" variant="hero">
-                  Free Case Evaluation
+                  Case Evaluation
                 </Button>
               </Link>
             </div>
@@ -159,12 +159,12 @@ const KingsportDisability = () => {
             <div className="max-w-3xl mx-auto text-center">
               <h2 className="text-4xl font-display font-bold mb-6">Kingsport Disability Lawyers Ready to Help</h2>
               <p className="text-xl text-muted-foreground mb-8">
-                Get the SSDI benefits you've earned. Call our Kingsport office today for a free disability case evaluation.
+                Get the SSDI benefits you've earned. Call our Kingsport office today for a disability case evaluation.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <Link to="/contact">
                   <Button size="lg" variant="hero">
-                    Schedule Free Consultation
+                    Schedule Consultation
                   </Button>
                 </Link>
                 <Link to="/disability">

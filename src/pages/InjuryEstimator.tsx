@@ -111,7 +111,7 @@ const InjuryEstimator = () => {
 
         <Link to="/contact">
           <Button size="lg" variant="hero" className="w-full">
-            Get Free Case Evaluation
+            Get Case Evaluation
           </Button>
         </Link>
       </Card>

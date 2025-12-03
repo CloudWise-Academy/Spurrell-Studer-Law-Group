@@ -205,7 +205,7 @@ const SuccessStories = () => {
               <p className="text-muted-foreground leading-relaxed text-center">
                 These case results are provided for informational purposes only. Every case is unique, and past results 
                 do not guarantee or predict future outcomes. The value of your case depends on many factors including the 
-                severity of injuries, available insurance, liability issues, and specific facts. Schedule a free consultation 
+                severity of injuries, available insurance, liability issues, and specific facts. Schedule a consultation 
                 for a realistic assessment of your individual case.
               </p>
             </Card>
@@ -221,7 +221,7 @@ const SuccessStories = () => {
               </p>
               <Link to="/contact">
                 <Button size="lg" variant="hero">
-                  Schedule Your Free Consultation
+                  Schedule Your Consultation
                 </Button>
               </Link>
             </div>

@@ -38,7 +38,7 @@ const CostAndFees = () => {
               </p>
               <Link to="/contact">
                 <Button size="lg" variant="hero">
-                  Get Your Free Consultation
+                  Get Your Consultation
                 </Button>
               </Link>
             </div>
@@ -63,7 +63,7 @@ const CostAndFees = () => {
                 </div>
                 <h3 className="text-xl font-semibold mb-2">No Hidden Fees</h3>
                 <p className="text-muted-foreground">
-                  All costs discussed upfront during your free consultation
+                  All costs discussed upfront during your consultation
                 </p>
               </Card>
 
@@ -322,7 +322,7 @@ const CostAndFees = () => {
                   <h3 className="text-lg font-semibold mb-2">What if I can't afford attorney fees?</h3>
                   <p className="text-muted-foreground">
                     For personal injury and SSDI cases, you pay nothing upfront. For bankruptcy and other 
-                    matters, we offer flexible payment plans. During your free consultation, we'll work with 
+                    matters, we offer flexible payment plans. During your consultation, we'll work with 
                     you to find a solution that fits your budget.
                   </p>
                 </Card>
@@ -337,9 +337,9 @@ const CostAndFees = () => {
                 </Card>
 
                 <Card className="p-6">
-                  <h3 className="text-lg font-semibold mb-2">Do you offer free consultations?</h3>
+                  <h3 className="text-lg font-semibold mb-2">Do you offer consultations?</h3>
                   <p className="text-muted-foreground">
-                    Yes! We offer free consultations for all practice areas. This allows us to understand your 
+                    Yes! We offer consultations for all practice areas. This allows us to understand your 
                     situation, explain your options, and provide a clear fee estimate before you make any commitment.
                   </p>
                 </Card>
@@ -364,12 +364,12 @@ const CostAndFees = () => {
             <div className="max-w-3xl mx-auto text-center">
               <h2 className="text-4xl font-display font-bold mb-6">Get a Clear Fee Estimate Today</h2>
               <p className="text-xl text-muted-foreground mb-8">
-                Schedule your free consultation to discuss your case and get transparent pricing. 
+                Schedule your consultation to discuss your case and get transparent pricing. 
                 No obligations, no hidden fees, no surprises.
               </p>
               <Link to="/contact">
                 <Button size="lg" variant="hero">
-                  Schedule Free Consultation
+                  Schedule Consultation
                 </Button>
               </Link>
               <p className="text-sm text-muted-foreground mt-4">

@@ -19,7 +19,7 @@ const SlipAndFall = () => {
               </p>
               <Link to="/contact">
                 <Button size="lg" variant="hero">
-                  Free Case Evaluation
+                  Case Evaluation
                 </Button>
               </Link>
             </div>
@@ -145,7 +145,7 @@ const SlipAndFall = () => {
                 <div className="bg-card border rounded-lg p-6">
                   <h3 className="font-semibold mb-3">4. Contact Our Attorneys</h3>
                   <p className="text-muted-foreground">
-                    Property owners have teams of lawyers and insurance adjusters. Level the playing field—call us for a free consultation.
+                    Property owners have teams of lawyers and insurance adjusters. Level the playing field—call us for a consultation.
                   </p>
                 </div>
               </div>

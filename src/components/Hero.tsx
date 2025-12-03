@@ -36,7 +36,7 @@ export const Hero = () => {
               className="bg-primary-foreground/10 border-primary-foreground/20 text-primary-foreground hover:bg-primary-foreground/20 hover:text-primary-foreground backdrop-blur-sm"
               asChild
             >
-              <Link to="/contact#contact">Free Consultation</Link>
+              <Link to="/contact#contact">Consultation</Link>
             </Button>
           </div>
 

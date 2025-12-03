@@ -53,7 +53,7 @@ const faqCategories = [
       },
       {
         q: "How much is my injury case worth?",
-        a: "Case value depends on many factors: severity of injuries, medical expenses, lost wages, pain and suffering, and long-term impacts. We'll provide a realistic assessment during your free consultation."
+        a: "Case value depends on many factors: severity of injuries, medical expenses, lost wages, pain and suffering, and long-term impacts. We'll provide a realistic assessment during your consultation."
       }
     ]
   },
@@ -61,7 +61,7 @@ const faqCategories = [
     category: "General",
     questions: [
       {
-        q: "Do you offer free consultations?",
+        q: "Do you offer consultations?",
         a: "Yes! We offer free, no-obligation consultations for all practice areas. This allows us to understand your situation and explain your options without any financial commitment."
       },
       {
@@ -131,11 +131,11 @@ const FAQ = () => {
             <div className="max-w-3xl mx-auto text-center">
               <h2 className="text-4xl font-display font-bold mb-6">Still Have Questions?</h2>
               <p className="text-xl text-muted-foreground mb-8">
-                We're here to help. Schedule a free consultation to discuss your specific situation.
+                We're here to help. Schedule a consultation to discuss your specific situation.
               </p>
               <Link to="/contact">
                 <Button size="lg" variant="hero">
-                  Get Your Free Consultation
+                  Get Your Consultation
                 </Button>
               </Link>
             </div>

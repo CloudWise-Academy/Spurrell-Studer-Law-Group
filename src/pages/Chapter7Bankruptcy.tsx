@@ -106,7 +106,7 @@ const Chapter7Bankruptcy = () => {
                   <div className="flex gap-4">
                     <div className="flex items-center justify-center w-12 h-12 rounded-full bg-accent/10 text-accent font-bold shrink-0">1</div>
                     <div>
-                      <h4 className="font-semibold mb-1">Free Consultation</h4>
+                      <h4 className="font-semibold mb-1">Consultation</h4>
                       <p className="text-muted-foreground">We review your finances and determine if Chapter 7 is right for you.</p>
                     </div>
                   </div>
@@ -153,7 +153,7 @@ const Chapter7Bankruptcy = () => {
               </p>
               <Link to="/contact">
                 <Button size="lg" variant="hero">
-                  Get Your Free Case Evaluation
+                  Get Your Case Evaluation
                 </Button>
               </Link>
             </div>

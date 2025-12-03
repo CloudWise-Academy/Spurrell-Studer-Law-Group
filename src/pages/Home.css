@@ -1,0 +1,93 @@
+/* Brand Colors - Teal Scheme */
+:root {
+    --primary: #1a5f7a;
+    --secondary: #d4c5b9;
+    --dark: #0a1a2a;
+    --teal-medium: #2d8a9e;
+    --beige-light: #e8dfd6;
+}
+
+body {
+    font-family: "Inter", sans-serif;
+    background: #fff;
+}
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(135deg, rgba(26, 95, 122, 0.65) 0%, rgba(45, 138, 158, 0.60) 100%),
+        url('https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+    height: 75vh;
+    display: flex;
+    align-items: center;
+    color: white;
+    position: relative;
+    margin-top: 90px;
+}
+
+.hero-overlay {
+    background: rgba(0, 0, 0, 0.1);
+    position: absolute;
+    inset: 0;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+.btn-gold {
+    background: var(--secondary);
+    color: var(--primary);
+    font-weight: 600;
+}
+
+.btn-gold:hover {
+    background: var(--beige-light);
+    color: var(--primary);
+}
+
+/* Section Titles */
+.section-title {
+    font-size: 2.2rem;
+    font-weight: 700;
+    position: relative;
+    display: inline-block;
+    color: var(--primary);
+}
+
+.section-title:after {
+    content: "";
+    width: 60px;
+    height: 3px;
+    background: linear-gradient(to right, var(--teal-medium) 0%, var(--secondary) 100%);
+    position: absolute;
+    left: 0;
+    bottom: -8px;
+}
+
+/* Cards */
+.service-card,
+.attorney-card {
+    border: none;
+    box-shadow: 0 4px 15px rgba(26, 95, 122, 0.1);
+    transition: 0.2s;
+    border: 1px solid rgba(26, 95, 122, 0.1);
+}
+
+.service-card:hover,
+.attorney-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(26, 95, 122, 0.2);
+    border-color: var(--teal-medium);
+}
+
+.service-card i,
+.attorney-card i {
+    color: var(--teal-medium);
+}
+
+/* Footer */
+footer {
+    background: var(--primary);
+    color: #fff;
+}

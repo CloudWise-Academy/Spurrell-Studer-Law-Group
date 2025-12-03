@@ -30,7 +30,7 @@ export const SupportChatbot = () => {
   const [messages, setMessages] = useState<Message[]>([
     {
       role: "assistant",
-      content: "Hi! I'm here to help you navigate our website and answer questions about Premier Law. How can I assist you today?",
+      content: "Hi! I'm here to help you navigate our website and answer questions about Spurrell & Studer Law Group. How can I assist you today?",
     },
   ]);
   const [input, setInput] = useState("");
@@ -79,7 +79,7 @@ export const SupportChatbot = () => {
 
       // Remove the form message and add confirmation
       setMessages((prev) => prev.filter(msg => msg.role !== "form"));
-      
+
       const confirmationMessage: Message = {
         role: "assistant",
         content: `Thank you, ${contactForm.name}! I've received your information. Someone from our team will reach out to you at ${contactForm.email} or ${contactForm.phone} soon${contactForm.message ? " regarding: " + contactForm.message : ""}. Is there anything else I can help you with?`,
@@ -114,7 +114,7 @@ export const SupportChatbot = () => {
       if (error) throw error;
 
       const choice = data.choices?.[0];
-      
+
       if (choice?.message?.content) {
         const assistantMessage: Message = {
           role: "assistant",
@@ -155,8 +155,8 @@ export const SupportChatbot = () => {
       <Button
         onClick={() => setIsOpen(true)}
         className="fixed bottom-6 right-6 h-14 w-14 rounded-full shadow-lg z-50"
-        variant="hero"
         size="icon"
+        style={{ backgroundColor: '#d4c5b9', color: '#1a5f7a' }}
       >
         <MessageCircle className="h-6 w-6" />
       </Button>
@@ -166,7 +166,7 @@ export const SupportChatbot = () => {
   return (
     <div className="fixed bottom-6 right-6 w-96 h-[600px] bg-background border rounded-lg shadow-2xl flex flex-col z-50">
       {/* Header */}
-      <div className="flex items-center justify-between p-4 border-b bg-accent text-accent-foreground rounded-t-lg">
+      <div className="flex items-center justify-between p-4 border-b rounded-t-lg" style={{ backgroundColor: '#d4c5b9', color: '#1a5f7a' }}>
         <div className="flex items-center gap-2">
           <MessageCircle className="h-5 w-5" />
           <h3 className="font-semibold">Support Chat</h3>
@@ -175,7 +175,8 @@ export const SupportChatbot = () => {
           onClick={() => setIsOpen(false)}
           variant="ghost"
           size="icon"
-          className="h-8 w-8 hover:bg-accent-foreground/10"
+          className="h-8 w-8"
+          style={{ color: '#1a5f7a' }}
         >
           <X className="h-4 w-4" />
         </Button>
@@ -232,30 +233,30 @@ export const SupportChatbot = () => {
                       className="text-sm"
                     />
                   </div>
-                  <Button onClick={handleSubmitContact} variant="hero" className="w-full h-9">
+                  <Button onClick={handleSubmitContact} className="w-full h-9" style={{ backgroundColor: '#d4c5b9', color: '#1a5f7a' }}>
                     Submit
                   </Button>
                 </div>
               </div>
             ) : (
               <div
-                className={`flex flex-col ${
-                  message.role === "user" ? "items-end" : "items-start"
-                }`}
+                className={`flex flex-col ${message.role === "user" ? "items-end" : "items-start"
+                  }`}
               >
                 <div
-                  className={`max-w-[80%] rounded-lg p-3 ${
-                    message.role === "user"
-                      ? "bg-accent text-accent-foreground"
-                      : "bg-muted text-foreground"
-                  }`}
+                  className={`max-w-[80%] rounded-lg p-3 ${message.role === "user"
+                    ? ""
+                    : "bg-muted text-foreground"
+                    }`}
+                  style={message.role === "user" ? { backgroundColor: '#d4c5b9', color: '#1a5f7a' } : {}}
                 >
                   <p className="text-sm whitespace-pre-wrap">{message.content}</p>
                 </div>
                 {message.role === "assistant" && (
                   <button
                     onClick={handleTalkToPerson}
-                    className="text-xs text-muted-foreground hover:text-accent transition-colors mt-1 ml-2"
+                    className="text-xs hover:underline transition-colors mt-1 ml-2"
+                    style={{ color: '#2d8a9e' }}
                   >
                     Talk to a person →
                   </button>
@@ -289,7 +290,7 @@ export const SupportChatbot = () => {
             onClick={handleSend}
             disabled={isLoading || !input.trim()}
             size="icon"
-            variant="hero"
+            style={{ backgroundColor: '#d4c5b9', color: '#1a5f7a' }}
           >
             <Send className="h-4 w-4" />
           </Button>

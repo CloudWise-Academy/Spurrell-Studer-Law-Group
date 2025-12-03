@@ -25,7 +25,7 @@ const JohnsonCityDisability = () => {
               </p>
               <Link to="/contact">
                 <Button size="lg" variant="hero">
-                  Free Case Evaluation
+                  Case Evaluation
                 </Button>
               </Link>
             </div>
@@ -144,12 +144,12 @@ const JohnsonCityDisability = () => {
             <div className="max-w-3xl mx-auto text-center">
               <h2 className="text-4xl font-display font-bold mb-6">Get the Disability Benefits You Deserve</h2>
               <p className="text-xl text-muted-foreground mb-8">
-                Don't fight Social Security alone. Call our Johnson City disability lawyers today for a free consultation.
+                Don't fight Social Security alone. Call our Johnson City disability lawyers today for a consultation.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <Link to="/contact">
                   <Button size="lg" variant="hero">
-                    Schedule Free Consultation
+                    Schedule Consultation
                   </Button>
                 </Link>
                 <Link to="/disability">

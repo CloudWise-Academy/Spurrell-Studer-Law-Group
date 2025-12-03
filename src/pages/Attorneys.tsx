@@ -1,14 +1,13 @@
 import { Navigation } from "@/components/Navigation";
-import { Footer } from "@/components/Footer";
 import { AttorneyTeam } from "@/components/AttorneyTeam";
 
 const Attorneys = () => {
   return (
     <div className="min-h-screen">
       <Navigation />
-      <main className="pt-20">
+      <main className="pt-24">
         {/* Hero Section */}
-        <section className="py-24 bg-gradient-to-br from-primary/5 to-accent/5">
+        <section className="py-24" style={{ background: 'linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%)' }}>
           <div className="container px-4 mx-auto">
             <div className="max-w-4xl mx-auto text-center fade-in">
               <h1 className="text-5xl md:text-6xl font-display font-bold mb-6">
@@ -24,7 +23,9 @@ const Attorneys = () => {
         {/* Attorney Team */}
         <AttorneyTeam />
       </main>
-      <Footer />
+      <footer className="py-4 text-center" style={{ background: '#1a5f7a', color: 'white' }}>
+        <p className="mb-0">&copy; {new Date().getFullYear()} Spurrell, Studer & Ganger, PLLC. All Rights Reserved.</p>
+      </footer>
     </div>
   );
 };

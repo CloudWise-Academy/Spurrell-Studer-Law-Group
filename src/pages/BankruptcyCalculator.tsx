@@ -55,7 +55,7 @@ const BankruptcyCalculator = () => {
           <div className="space-y-3 mb-6">
             <h4 className="font-semibold">Next Steps:</h4>
             <ul className="space-y-2 text-muted-foreground">
-              <li>• Schedule a free consultation to verify eligibility</li>
+              <li>• Schedule a consultation to verify eligibility</li>
               <li>• Gather recent pay stubs and tax returns</li>
               <li>• List all debts and creditors</li>
               <li>• We'll calculate your exact means test results</li>
@@ -82,7 +82,7 @@ const BankruptcyCalculator = () => {
           <div className="space-y-3 mb-6">
             <h4 className="font-semibold">Next Steps:</h4>
             <ul className="space-y-2 text-muted-foreground">
-              <li>• Schedule a free consultation to discuss repayment options</li>
+              <li>• Schedule a consultation to discuss repayment options</li>
               <li>• Calculate affordable monthly payment amounts</li>
               <li>• Review foreclosure timeline if applicable</li>
               <li>• We'll create a customized Chapter 13 plan</li>
@@ -103,7 +103,7 @@ const BankruptcyCalculator = () => {
           </h3>
           <p className="text-muted-foreground leading-relaxed mb-6">
             Your situation requires personalized analysis. You may qualify for bankruptcy, or you might have other debt 
-            relief options. Schedule a free consultation so we can review your complete financial picture and recommend 
+            relief options. Schedule a consultation so we can review your complete financial picture and recommend 
             the best path forward.
           </p>
           <div className="space-y-3 mb-6">
@@ -341,7 +341,7 @@ const BankruptcyCalculator = () => {
                     <p className="text-sm text-muted-foreground text-center">
                       <strong>Disclaimer:</strong> This calculator provides general guidance only. Bankruptcy eligibility 
                       depends on many factors including income, expenses, assets, and debt types. Results do not constitute 
-                      legal advice. Schedule a free consultation for a complete evaluation of your situation.
+                      legal advice. Schedule a consultation for a complete evaluation of your situation.
                     </p>
                   </Card>
                 </div>

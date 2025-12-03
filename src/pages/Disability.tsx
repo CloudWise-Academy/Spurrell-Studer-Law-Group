@@ -21,7 +21,7 @@ const Disability = () => {
               </p>
               <Link to="/contact">
                 <Button size="lg" variant="hero">
-                  Free Case Evaluation
+                  Case Evaluation
                 </Button>
               </Link>
             </div>

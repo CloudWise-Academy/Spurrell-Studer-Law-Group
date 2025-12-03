@@ -115,7 +115,7 @@ const SSDIApplication = () => {
               </p>
               <Link to="/contact">
                 <Button size="lg" variant="hero">
-                  Schedule Your Free Consultation
+                  Schedule Your Consultation
                 </Button>
               </Link>
             </div>
